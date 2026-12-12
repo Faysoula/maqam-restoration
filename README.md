@@ -91,7 +91,7 @@ project folder is several GB. Respect each source's terms of use.
 | Model 5 | Model 2 fine-tuned like Model 4, with 838 s of noise mined from whole training records (vs 39 s of run-in noise) | ours |
 | BABE-2 | generative (diffusion) restorer, used only in the pilot | [eloimoliner/BABE2-music-restoration](https://github.com/eloimoliner/BABE2-music-restoration) (Moliner et al.) |
 | MaqamNet | maqam classifier, used as a judge in section 3.4 | [Music-Intelligence-Lab/maqamnet](https://github.com/Music-Intelligence-Lab/maqamnet) |
-| CREPE | pitch tracker behind the drift and pull metrics | [torchcrepe](https://github.com/maxrjones/torchcrepe) (Kim et al., 2018) |
+| CREPE | pitch tracker behind the drift and pull metrics | [torchcrepe](https://github.com/maxrmorrison/torchcrepe) (Kim et al., 2018) |
 | Spectral gating | baseline | [noisereduce](https://github.com/timsainb/noisereduce) |
 
 **Trained weights:** https://drive.google.com/drive/folders/1XAwMLHnlZRjfeNKx6jfrTnDfvBrpFa7-?usp=sharing
