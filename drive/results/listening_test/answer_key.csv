@@ -1,0 +1,101 @@
+file,record,id,damage,artist,version,start_s
+r01_8wy6u.mp3,r01,78_sabah-part-1_lamine-biddi-aati-galbi_gbia0396771a,light,LAMINE BIDDI AATI GALBI,original 78,20.0
+r01_34gbk.mp3,r01,78_sabah-part-1_lamine-biddi-aati-galbi_gbia0396771a,light,LAMINE BIDDI AATI GALBI,Aalto (pretrained),20.0
+r01_j67as.mp3,r01,78_sabah-part-1_lamine-biddi-aati-galbi_gbia0396771a,light,LAMINE BIDDI AATI GALBI,Aalto fine-tuned (Arabic),20.0
+r01_4e3dr.mp3,r01,78_sabah-part-1_lamine-biddi-aati-galbi_gbia0396771a,light,LAMINE BIDDI AATI GALBI,U-Net v2 (ours),20.0
+r01_4kmjz.mp3,r01,78_sabah-part-1_lamine-biddi-aati-galbi_gbia0396771a,light,LAMINE BIDDI AATI GALBI,U-Net v2 + real 78s (ours),20.0
+r02_h9qrs.mp3,r02,78_none-legible_orchestre-prof-mohamed-abdel-wahab_gbia0378162a,light,Orchestre Prof. Mohamed Abdel-Wahab,original 78,1.0
+r02_vus94.mp3,r02,78_none-legible_orchestre-prof-mohamed-abdel-wahab_gbia0378162a,light,Orchestre Prof. Mohamed Abdel-Wahab,Aalto (pretrained),1.0
+r02_3ywm9.mp3,r02,78_none-legible_orchestre-prof-mohamed-abdel-wahab_gbia0378162a,light,Orchestre Prof. Mohamed Abdel-Wahab,Aalto fine-tuned (Arabic),1.0
+r02_rg5e5.mp3,r02,78_none-legible_orchestre-prof-mohamed-abdel-wahab_gbia0378162a,light,Orchestre Prof. Mohamed Abdel-Wahab,U-Net v2 (ours),1.0
+r02_vdbqb.mp3,r02,78_none-legible_orchestre-prof-mohamed-abdel-wahab_gbia0378162a,light,Orchestre Prof. Mohamed Abdel-Wahab,U-Net v2 + real 78s (ours),1.0
+r03_es9r4.mp3,r03,78_allomah-illomah_wadih-elsafi_gbia0393212a,light,WADIH ELSAFI,original 78,20.0
+r03_74wqs.mp3,r03,78_allomah-illomah_wadih-elsafi_gbia0393212a,light,WADIH ELSAFI,Aalto (pretrained),20.0
+r03_jsnh9.mp3,r03,78_allomah-illomah_wadih-elsafi_gbia0393212a,light,WADIH ELSAFI,Aalto fine-tuned (Arabic),20.0
+r03_adf9y.mp3,r03,78_allomah-illomah_wadih-elsafi_gbia0393212a,light,WADIH ELSAFI,U-Net v2 (ours),20.0
+r03_6gzns.mp3,r03,78_allomah-illomah_wadih-elsafi_gbia0393212a,light,WADIH ELSAFI,U-Net v2 + real 78s (ours),20.0
+r04_aw4xe.mp3,r04,78_aouili-chibani_hadja-hemdaouia_gbia0059557a,light,Hadja Hemdaouia,original 78,2.0
+r04_tj86f.mp3,r04,78_aouili-chibani_hadja-hemdaouia_gbia0059557a,light,Hadja Hemdaouia,Aalto (pretrained),2.0
+r04_s85yw.mp3,r04,78_aouili-chibani_hadja-hemdaouia_gbia0059557a,light,Hadja Hemdaouia,Aalto fine-tuned (Arabic),2.0
+r04_bzrch.mp3,r04,78_aouili-chibani_hadja-hemdaouia_gbia0059557a,light,Hadja Hemdaouia,U-Net v2 (ours),2.0
+r04_tzsw6.mp3,r04,78_aouili-chibani_hadja-hemdaouia_gbia0059557a,light,Hadja Hemdaouia,U-Net v2 + real 78s (ours),2.0
+r05_ynwvd.mp3,r05,78_yawardeen_sana-elsaghira_gbia0393210b,light,SANA ELSAGHIRA,original 78,5.0
+r05_bxpvm.mp3,r05,78_yawardeen_sana-elsaghira_gbia0393210b,light,SANA ELSAGHIRA,Aalto (pretrained),5.0
+r05_gen4p.mp3,r05,78_yawardeen_sana-elsaghira_gbia0393210b,light,SANA ELSAGHIRA,Aalto fine-tuned (Arabic),5.0
+r05_nu9pv.mp3,r05,78_yawardeen_sana-elsaghira_gbia0393210b,light,SANA ELSAGHIRA,U-Net v2 (ours),5.0
+r05_qvqwt.mp3,r05,78_yawardeen_sana-elsaghira_gbia0393210b,light,SANA ELSAGHIRA,U-Net v2 + real 78s (ours),5.0
+r06_x8euq.mp3,r06,78_dakhl-ouyounak_karawan_gbia0393211b,light,KARAWAN,original 78,20.0
+r06_nhbp4.mp3,r06,78_dakhl-ouyounak_karawan_gbia0393211b,light,KARAWAN,Aalto (pretrained),20.0
+r06_cp98g.mp3,r06,78_dakhl-ouyounak_karawan_gbia0393211b,light,KARAWAN,Aalto fine-tuned (Arabic),20.0
+r06_axaks.mp3,r06,78_dakhl-ouyounak_karawan_gbia0393211b,light,KARAWAN,U-Net v2 (ours),20.0
+r06_6cxte.mp3,r06,78_dakhl-ouyounak_karawan_gbia0393211b,light,KARAWAN,U-Net v2 + real 78s (ours),20.0
+r07_55r8v.mp3,r07,78_min-aouilha_jamili-matouk_gbia0393230b,medium,JAMILI MATOUK,original 78,7.0
+r07_78uje.mp3,r07,78_min-aouilha_jamili-matouk_gbia0393230b,medium,JAMILI MATOUK,Aalto (pretrained),7.0
+r07_uf27h.mp3,r07,78_min-aouilha_jamili-matouk_gbia0393230b,medium,JAMILI MATOUK,Aalto fine-tuned (Arabic),7.0
+r07_ubfn6.mp3,r07,78_min-aouilha_jamili-matouk_gbia0393230b,medium,JAMILI MATOUK,U-Net v2 (ours),7.0
+r07_9wvub.mp3,r07,78_min-aouilha_jamili-matouk_gbia0393230b,medium,JAMILI MATOUK,U-Net v2 + real 78s (ours),7.0
+r08_n9pgh.mp3,r08,78_sakrat-elomr_george-farah_gbia0393208b,medium,George Farah,original 78,2.0
+r08_zb96u.mp3,r08,78_sakrat-elomr_george-farah_gbia0393208b,medium,George Farah,Aalto (pretrained),2.0
+r08_r2trk.mp3,r08,78_sakrat-elomr_george-farah_gbia0393208b,medium,George Farah,Aalto fine-tuned (Arabic),2.0
+r08_q2baz.mp3,r08,78_sakrat-elomr_george-farah_gbia0393208b,medium,George Farah,U-Net v2 (ours),2.0
+r08_n3a7d.mp3,r08,78_sakrat-elomr_george-farah_gbia0393208b,medium,George Farah,U-Net v2 + real 78s (ours),2.0
+r09_p8dxz.mp3,r09,78_dakhl-ouyounak_karawan_gbia0393211a,medium,KARAWAN,original 78,6.0
+r09_qctq6.mp3,r09,78_dakhl-ouyounak_karawan_gbia0393211a,medium,KARAWAN,Aalto (pretrained),6.0
+r09_ymbvj.mp3,r09,78_dakhl-ouyounak_karawan_gbia0393211a,medium,KARAWAN,Aalto fine-tuned (Arabic),6.0
+r09_y5n7t.mp3,r09,78_dakhl-ouyounak_karawan_gbia0393211a,medium,KARAWAN,U-Net v2 (ours),6.0
+r09_t2379.mp3,r09,78_dakhl-ouyounak_karawan_gbia0393211a,medium,KARAWAN,U-Net v2 + real 78s (ours),6.0
+r10_ep7ka.mp3,r10,78_yawardeen_sana-elsaghira_gbia0393210a,medium,SANA ELSAGHIRA,original 78,3.0
+r10_u224w.mp3,r10,78_yawardeen_sana-elsaghira_gbia0393210a,medium,SANA ELSAGHIRA,Aalto (pretrained),3.0
+r10_e5p54.mp3,r10,78_yawardeen_sana-elsaghira_gbia0393210a,medium,SANA ELSAGHIRA,Aalto fine-tuned (Arabic),3.0
+r10_9a5ws.mp3,r10,78_yawardeen_sana-elsaghira_gbia0393210a,medium,SANA ELSAGHIRA,U-Net v2 (ours),3.0
+r10_38scz.mp3,r10,78_yawardeen_sana-elsaghira_gbia0393210a,medium,SANA ELSAGHIRA,U-Net v2 + real 78s (ours),3.0
+r11_hhfg7.mp3,r11,78_min-abi-ma-ahwa-ii_cheikh-sayed-safty-caire_gbia0299738b,medium,"Cheikh Sayed Safty, Caire",original 78,20.0
+r11_ndfpm.mp3,r11,78_min-abi-ma-ahwa-ii_cheikh-sayed-safty-caire_gbia0299738b,medium,"Cheikh Sayed Safty, Caire",Aalto (pretrained),20.0
+r11_k85u9.mp3,r11,78_min-abi-ma-ahwa-ii_cheikh-sayed-safty-caire_gbia0299738b,medium,"Cheikh Sayed Safty, Caire",Aalto fine-tuned (Arabic),20.0
+r11_mejc8.mp3,r11,78_min-abi-ma-ahwa-ii_cheikh-sayed-safty-caire_gbia0299738b,medium,"Cheikh Sayed Safty, Caire",U-Net v2 (ours),20.0
+r11_gqg9e.mp3,r11,78_min-abi-ma-ahwa-ii_cheikh-sayed-safty-caire_gbia0299738b,medium,"Cheikh Sayed Safty, Caire",U-Net v2 + real 78s (ours),20.0
+r12_s8t66.mp3,r12,78_min-aouilha_jamili-matouk_gbia0393230a,medium,JAMILI MATOUK,original 78,4.0
+r12_22uv4.mp3,r12,78_min-aouilha_jamili-matouk_gbia0393230a,medium,JAMILI MATOUK,Aalto (pretrained),4.0
+r12_q86np.mp3,r12,78_min-aouilha_jamili-matouk_gbia0393230a,medium,JAMILI MATOUK,Aalto fine-tuned (Arabic),4.0
+r12_z7cch.mp3,r12,78_min-aouilha_jamili-matouk_gbia0393230a,medium,JAMILI MATOUK,U-Net v2 (ours),4.0
+r12_qftt8.mp3,r12,78_min-aouilha_jamili-matouk_gbia0393230a,medium,JAMILI MATOUK,U-Net v2 + real 78s (ours),4.0
+r13_2h33y.mp3,r13,78_none-legible_jamili-matouk_gbia0393215b,medium,JAMILI MATOUK,original 78,3.0
+r13_xkzew.mp3,r13,78_none-legible_jamili-matouk_gbia0393215b,medium,JAMILI MATOUK,Aalto (pretrained),3.0
+r13_79kmw.mp3,r13,78_none-legible_jamili-matouk_gbia0393215b,medium,JAMILI MATOUK,Aalto fine-tuned (Arabic),3.0
+r13_pzgfb.mp3,r13,78_none-legible_jamili-matouk_gbia0393215b,medium,JAMILI MATOUK,U-Net v2 (ours),3.0
+r13_rgk74.mp3,r13,78_none-legible_jamili-matouk_gbia0393215b,medium,JAMILI MATOUK,U-Net v2 + real 78s (ours),3.0
+r14_5vd2v.mp3,r14,78_sahil-guefoun-ii_cheikh-youssef-el-menialawi-caire_gbia0299355b,heavy,Cheikh Youssef El Menialawi; CAIRE,original 78,2.0
+r14_7rfvr.mp3,r14,78_sahil-guefoun-ii_cheikh-youssef-el-menialawi-caire_gbia0299355b,heavy,Cheikh Youssef El Menialawi; CAIRE,Aalto (pretrained),2.0
+r14_xnkd8.mp3,r14,78_sahil-guefoun-ii_cheikh-youssef-el-menialawi-caire_gbia0299355b,heavy,Cheikh Youssef El Menialawi; CAIRE,Aalto fine-tuned (Arabic),2.0
+r14_2rhwp.mp3,r14,78_sahil-guefoun-ii_cheikh-youssef-el-menialawi-caire_gbia0299355b,heavy,Cheikh Youssef El Menialawi; CAIRE,U-Net v2 (ours),2.0
+r14_wcfzb.mp3,r14,78_sahil-guefoun-ii_cheikh-youssef-el-menialawi-caire_gbia0299355b,heavy,Cheikh Youssef El Menialawi; CAIRE,U-Net v2 + real 78s (ours),2.0
+r15_ypa2y.mp3,r15,78_dar-el-bachayer-ii_mohamed-eff-abdel-wahhab_gbia0322518b,heavy,Mohamed Eff. Abdel Wahhab,original 78,9.0
+r15_46z5d.mp3,r15,78_dar-el-bachayer-ii_mohamed-eff-abdel-wahhab_gbia0322518b,heavy,Mohamed Eff. Abdel Wahhab,Aalto (pretrained),9.0
+r15_77y3z.mp3,r15,78_dar-el-bachayer-ii_mohamed-eff-abdel-wahhab_gbia0322518b,heavy,Mohamed Eff. Abdel Wahhab,Aalto fine-tuned (Arabic),9.0
+r15_66t47.mp3,r15,78_dar-el-bachayer-ii_mohamed-eff-abdel-wahhab_gbia0322518b,heavy,Mohamed Eff. Abdel Wahhab,U-Net v2 (ours),9.0
+r15_kbfaq.mp3,r15,78_dar-el-bachayer-ii_mohamed-eff-abdel-wahhab_gbia0322518b,heavy,Mohamed Eff. Abdel Wahhab,U-Net v2 + real 78s (ours),9.0
+r16_ajhyh.mp3,r16,78_bifticarak-eh-yefidak-ii_feu-cheikh-youssef-el-menialawi_gbia0297717b,heavy,Feu Cheikh Youssef El Menialawi,original 78,12.0
+r16_8f9uh.mp3,r16,78_bifticarak-eh-yefidak-ii_feu-cheikh-youssef-el-menialawi_gbia0297717b,heavy,Feu Cheikh Youssef El Menialawi,Aalto (pretrained),12.0
+r16_bkvdf.mp3,r16,78_bifticarak-eh-yefidak-ii_feu-cheikh-youssef-el-menialawi_gbia0297717b,heavy,Feu Cheikh Youssef El Menialawi,Aalto fine-tuned (Arabic),12.0
+r16_dycar.mp3,r16,78_bifticarak-eh-yefidak-ii_feu-cheikh-youssef-el-menialawi_gbia0297717b,heavy,Feu Cheikh Youssef El Menialawi,U-Net v2 (ours),12.0
+r16_ku85t.mp3,r16,78_bifticarak-eh-yefidak-ii_feu-cheikh-youssef-el-menialawi_gbia0297717b,heavy,Feu Cheikh Youssef El Menialawi,U-Net v2 + real 78s (ours),12.0
+r17_w4qxg.mp3,r17,78_as-ahar-wa-abat_gbia0310714b,heavy,,original 78,8.0
+r17_vhf2u.mp3,r17,78_as-ahar-wa-abat_gbia0310714b,heavy,,Aalto (pretrained),8.0
+r17_nbh3r.mp3,r17,78_as-ahar-wa-abat_gbia0310714b,heavy,,Aalto fine-tuned (Arabic),8.0
+r17_865ab.mp3,r17,78_as-ahar-wa-abat_gbia0310714b,heavy,,U-Net v2 (ours),8.0
+r17_um5ke.mp3,r17,78_as-ahar-wa-abat_gbia0310714b,heavy,,U-Net v2 + real 78s (ours),8.0
+r18_dkwd3.mp3,r18,78_none-legible_layali-nahawand-ii-cheikh-abou-el-ela-mohamed-caire_gbia0299707b,heavy,"Layali Nahawand II; Cheikh Abou el Ela Mohamed, Caire",original 78,0.0
+r18_kkx5q.mp3,r18,78_none-legible_layali-nahawand-ii-cheikh-abou-el-ela-mohamed-caire_gbia0299707b,heavy,"Layali Nahawand II; Cheikh Abou el Ela Mohamed, Caire",Aalto (pretrained),0.0
+r18_3ke42.mp3,r18,78_none-legible_layali-nahawand-ii-cheikh-abou-el-ela-mohamed-caire_gbia0299707b,heavy,"Layali Nahawand II; Cheikh Abou el Ela Mohamed, Caire",Aalto fine-tuned (Arabic),0.0
+r18_26sgv.mp3,r18,78_none-legible_layali-nahawand-ii-cheikh-abou-el-ela-mohamed-caire_gbia0299707b,heavy,"Layali Nahawand II; Cheikh Abou el Ela Mohamed, Caire",U-Net v2 (ours),0.0
+r18_unwjv.mp3,r18,78_none-legible_layali-nahawand-ii-cheikh-abou-el-ela-mohamed-caire_gbia0299707b,heavy,"Layali Nahawand II; Cheikh Abou el Ela Mohamed, Caire",U-Net v2 + real 78s (ours),0.0
+r19_3crxb.mp3,r19,78_mohamad-shamkh_mal-albak-alaya_gbia0073185a,heavy,Mal Albak Alaya,original 78,4.0
+r19_w74y3.mp3,r19,78_mohamad-shamkh_mal-albak-alaya_gbia0073185a,heavy,Mal Albak Alaya,Aalto (pretrained),4.0
+r19_nmczk.mp3,r19,78_mohamad-shamkh_mal-albak-alaya_gbia0073185a,heavy,Mal Albak Alaya,Aalto fine-tuned (Arabic),4.0
+r19_5r6ef.mp3,r19,78_mohamad-shamkh_mal-albak-alaya_gbia0073185a,heavy,Mal Albak Alaya,U-Net v2 (ours),4.0
+r19_masxx.mp3,r19,78_mohamad-shamkh_mal-albak-alaya_gbia0073185a,heavy,Mal Albak Alaya,U-Net v2 + real 78s (ours),4.0
+r20_gfuw8.mp3,r20,78_none-legible_prof-mohamed-abdel-wahab_gbia0393203a,heavy,Prof. Mohamed Abdel-Wahab,original 78,20.0
+r20_6nfh6.mp3,r20,78_none-legible_prof-mohamed-abdel-wahab_gbia0393203a,heavy,Prof. Mohamed Abdel-Wahab,Aalto (pretrained),20.0
+r20_r9xvd.mp3,r20,78_none-legible_prof-mohamed-abdel-wahab_gbia0393203a,heavy,Prof. Mohamed Abdel-Wahab,Aalto fine-tuned (Arabic),20.0
+r20_vn5ef.mp3,r20,78_none-legible_prof-mohamed-abdel-wahab_gbia0393203a,heavy,Prof. Mohamed Abdel-Wahab,U-Net v2 (ours),20.0
+r20_xy4tn.mp3,r20,78_none-legible_prof-mohamed-abdel-wahab_gbia0393203a,heavy,Prof. Mohamed Abdel-Wahab,U-Net v2 + real 78s (ours),20.0

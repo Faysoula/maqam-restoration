@@ -1,0 +1,273 @@
+maqam,snr,predicted
+kurd,clean,rast
+kurd,20 dB,rast
+kurd,12 dB,rast
+kurd,6 dB,rast
+bayat,clean,segah
+bayat,20 dB,rast
+bayat,12 dB,segah
+bayat,6 dB,rast
+hijaz,clean,nahawand
+hijaz,20 dB,nahawand
+hijaz,12 dB,nahawand
+hijaz,6 dB,nahawand
+kurd,clean,bayat
+kurd,20 dB,bayat
+kurd,12 dB,bayat
+kurd,6 dB,bayat
+hijaz,clean,hijaz
+hijaz,20 dB,hijaz
+hijaz,12 dB,hijaz
+hijaz,6 dB,hijaz
+kurd,clean,kurd
+kurd,20 dB,kurd
+kurd,12 dB,kurd
+kurd,6 dB,kurd
+bayat,clean,bayat
+bayat,20 dB,bayat
+bayat,12 dB,bayat
+bayat,6 dB,rast
+segah,clean,segah
+segah,20 dB,segah
+segah,12 dB,segah
+segah,6 dB,segah
+bayat,clean,kurd
+bayat,20 dB,kurd
+bayat,12 dB,kurd
+bayat,6 dB,kurd
+hijaz,clean,nahawand
+hijaz,20 dB,nahawand
+hijaz,12 dB,nahawand
+hijaz,6 dB,nahawand
+rast,clean,rast
+rast,20 dB,rast
+rast,12 dB,rast
+rast,6 dB,rast
+kurd,clean,rast
+kurd,20 dB,rast
+kurd,12 dB,rast
+kurd,6 dB,rast
+segah,clean,hijaz
+segah,20 dB,hijaz
+segah,12 dB,hijaz
+segah,6 dB,hijaz
+kurd,clean,segah
+kurd,20 dB,bayat
+kurd,12 dB,segah
+kurd,6 dB,segah
+segah,clean,hijaz
+segah,20 dB,hijaz
+segah,12 dB,hijaz
+segah,6 dB,rast
+nahawand,clean,nahawand
+nahawand,20 dB,nahawand
+nahawand,12 dB,nahawand
+nahawand,6 dB,nahawand
+segah,clean,segah
+segah,20 dB,segah
+segah,12 dB,segah
+segah,6 dB,rast
+saba,clean,saba
+saba,20 dB,saba
+saba,12 dB,saba
+saba,6 dB,saba
+saba,clean,segah
+saba,20 dB,segah
+saba,12 dB,segah
+saba,6 dB,segah
+nahawand,clean,kurd
+nahawand,20 dB,kurd
+nahawand,12 dB,kurd
+nahawand,6 dB,kurd
+bayat,clean,bayat
+bayat,20 dB,bayat
+bayat,12 dB,bayat
+bayat,6 dB,bayat
+saba,clean,segah
+saba,20 dB,segah
+saba,12 dB,rast
+saba,6 dB,segah
+bayat,clean,bayat
+bayat,20 dB,bayat
+bayat,12 dB,bayat
+bayat,6 dB,bayat
+rast,clean,rast
+rast,20 dB,rast
+rast,12 dB,rast
+rast,6 dB,rast
+kurd,clean,segah
+kurd,20 dB,kurd
+kurd,12 dB,segah
+kurd,6 dB,kurd
+saba,clean,segah
+saba,20 dB,segah
+saba,12 dB,segah
+saba,6 dB,segah
+nahawand,clean,nahawand
+nahawand,20 dB,nahawand
+nahawand,12 dB,nahawand
+nahawand,6 dB,nahawand
+rast,clean,kurd
+rast,20 dB,kurd
+rast,12 dB,kurd
+rast,6 dB,kurd
+hijaz,clean,hijaz
+hijaz,20 dB,hijaz
+hijaz,12 dB,hijaz
+hijaz,6 dB,hijaz
+nahawand,clean,nahawand
+nahawand,20 dB,nahawand
+nahawand,12 dB,nahawand
+nahawand,6 dB,nahawand
+saba,clean,segah
+saba,20 dB,segah
+saba,12 dB,segah
+saba,6 dB,hijaz
+segah,clean,segah
+segah,20 dB,segah
+segah,12 dB,segah
+segah,6 dB,segah
+bayat,clean,kurd
+bayat,20 dB,kurd
+bayat,12 dB,rast
+bayat,6 dB,rast
+rast,clean,rast
+rast,20 dB,rast
+rast,12 dB,rast
+rast,6 dB,rast
+rast,clean,rast
+rast,20 dB,rast
+rast,12 dB,rast
+rast,6 dB,rast
+hijaz,clean,saba
+hijaz,20 dB,saba
+hijaz,12 dB,saba
+hijaz,6 dB,saba
+saba,clean,saba
+saba,20 dB,saba
+saba,12 dB,saba
+saba,6 dB,saba
+kurd,clean,kurd
+kurd,20 dB,kurd
+kurd,12 dB,kurd
+kurd,6 dB,kurd
+nahawand,clean,kurd
+nahawand,20 dB,kurd
+nahawand,12 dB,kurd
+nahawand,6 dB,kurd
+hijaz,clean,segah
+hijaz,20 dB,segah
+hijaz,12 dB,segah
+hijaz,6 dB,segah
+segah,clean,segah
+segah,20 dB,segah
+segah,12 dB,segah
+segah,6 dB,segah
+bayat,clean,nahawand
+bayat,20 dB,nahawand
+bayat,12 dB,nahawand
+bayat,6 dB,nahawand
+hijaz,clean,hijaz
+hijaz,20 dB,hijaz
+hijaz,12 dB,hijaz
+hijaz,6 dB,hijaz
+nahawand,clean,nahawand
+nahawand,20 dB,nahawand
+nahawand,12 dB,nahawand
+nahawand,6 dB,nahawand
+bayat,clean,kurd
+bayat,20 dB,kurd
+bayat,12 dB,kurd
+bayat,6 dB,kurd
+saba,clean,segah
+saba,20 dB,segah
+saba,12 dB,segah
+saba,6 dB,hijaz
+bayat,clean,nahawand
+bayat,20 dB,nahawand
+bayat,12 dB,nahawand
+bayat,6 dB,kurd
+kurd,clean,kurd
+kurd,20 dB,kurd
+kurd,12 dB,kurd
+kurd,6 dB,kurd
+segah,clean,segah
+segah,20 dB,segah
+segah,12 dB,segah
+segah,6 dB,segah
+saba,clean,saba
+saba,20 dB,saba
+saba,12 dB,saba
+saba,6 dB,saba
+nahawand,clean,kurd
+nahawand,20 dB,kurd
+nahawand,12 dB,kurd
+nahawand,6 dB,kurd
+segah,clean,segah
+segah,20 dB,segah
+segah,12 dB,segah
+segah,6 dB,segah
+hijaz,clean,segah
+hijaz,20 dB,segah
+hijaz,12 dB,segah
+hijaz,6 dB,segah
+kurd,clean,rast
+kurd,20 dB,rast
+kurd,12 dB,rast
+kurd,6 dB,rast
+nahawand,clean,nahawand
+nahawand,20 dB,nahawand
+nahawand,12 dB,nahawand
+nahawand,6 dB,nahawand
+kurd,clean,rast
+kurd,20 dB,rast
+kurd,12 dB,rast
+kurd,6 dB,rast
+rast,clean,bayat
+rast,20 dB,bayat
+rast,12 dB,bayat
+rast,6 dB,bayat
+hijaz,clean,hijaz
+hijaz,20 dB,hijaz
+hijaz,12 dB,hijaz
+hijaz,6 dB,hijaz
+nahawand,clean,kurd
+nahawand,20 dB,kurd
+nahawand,12 dB,kurd
+nahawand,6 dB,nahawand
+segah,clean,rast
+segah,20 dB,rast
+segah,12 dB,rast
+segah,6 dB,rast
+saba,clean,saba
+saba,20 dB,saba
+saba,12 dB,saba
+saba,6 dB,saba
+hijaz,clean,nahawand
+hijaz,20 dB,nahawand
+hijaz,12 dB,hijaz
+hijaz,6 dB,nahawand
+segah,clean,segah
+segah,20 dB,segah
+segah,12 dB,segah
+segah,6 dB,segah
+saba,clean,segah
+saba,20 dB,segah
+saba,12 dB,segah
+saba,6 dB,segah
+nahawand,clean,kurd
+nahawand,20 dB,kurd
+nahawand,12 dB,kurd
+nahawand,6 dB,kurd
+bayat,clean,rast
+bayat,20 dB,rast
+bayat,12 dB,rast
+bayat,6 dB,rast
+rast,clean,rast
+rast,20 dB,rast
+rast,12 dB,rast
+rast,6 dB,rast
+rast,clean,bayat
+rast,20 dB,bayat
+rast,12 dB,bayat
+rast,6 dB,bayat

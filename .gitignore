@@ -1,0 +1,25 @@
+# audio, model weights and archives stay in Google Drive (see README)
+*.wav
+*.flac
+*.mp3
+*.npy
+*.npz
+*.pt
+*.pth
+*.ckpt
+*.h5
+*.zip
+*.tar
+*.tar.gz
+*.xlsx
+checkpoints/
+drive/data/real78/
+drive/data/clean/
+drive/data/noise44/
+
+# local clutter
+.ipynb_checkpoints/
+__pycache__/
+.DS_Store
+Thumbs.db
+desktop.ini

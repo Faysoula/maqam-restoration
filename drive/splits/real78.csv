@@ -1,0 +1,229 @@
+identifier,split,damage,label,artist,path,music_bw_khz
+78_none-legible_asmahan_gbia0393201a,finetune,heavy,Alamphon,Asmahan,data/real78/78_none-legible_asmahan_gbia0393201a.mp3,11.02
+78_none-legible_asmahan_gbia0393200b,finetune,heavy,Alamphon,Asmahan,data/real78/78_none-legible_asmahan_gbia0393200b.mp3,4.5
+78_none-legible_asmahan_gbia0393201b,finetune,heavy,Alamphon,Asmahan,data/real78/78_none-legible_asmahan_gbia0393201b.mp3,4.2
+78_none-legible_asmahan_gbia0393198a,finetune,heavy,Alamphon,Asmahan,data/real78/78_none-legible_asmahan_gbia0393198a.mp3,4.83
+78_none-legible_asmahan_gbia0393200a,finetune,heavy,Alamphon,Asmahan,data/real78/78_none-legible_asmahan_gbia0393200a.mp3,11.02
+78_none-legible_prof-mohamed-abdel-wahab-gandol_gbia0393197a,finetune,heavy,Alamphon,Prof. Mohamed Abdel-Wahab; Gandol,data/real78/78_none-legible_prof-mohamed-abdel-wahab-gandol_gbia0393197a.mp3,3.6
+78_none-legible_prof-mohamed-abdel-wahab-gandol_gbia0393197b,finetune,heavy,Alamphon,Prof. Mohamed Abdel-Wahab; Gandol,data/real78/78_none-legible_prof-mohamed-abdel-wahab-gandol_gbia0393197b.mp3,3.8
+78_none-legible_yaweil-elie-baida_gbia0310713a,finetune,heavy,Alamphon,YAWEIL; ELIE BAIDA,data/real78/78_none-legible_yaweil-elie-baida_gbia0310713a.mp3,3.63
+78_none-legible_yaweil-elie-baida_gbia0310713b,finetune,heavy,Alamphon,YAWEIL; ELIE BAIDA,data/real78/78_none-legible_yaweil-elie-baida_gbia0310713b.mp3,4.59
+78_mahma-ereet-brawayat-abdel-ghany-el-sheik_gbia0475043a,finetune,heavy,Arabphon,,data/real78/78_mahma-ereet-brawayat-abdel-ghany-el-sheik_gbia0475043a.mp3,10.52
+78_heila-heila-hob_gbia0475033b,finetune,heavy,Arabphon,,data/real78/78_heila-heila-hob_gbia0475033b.mp3,4.62
+78_ed-hakee-wa-ghanee_abdel-wahab_gbia0475608a,finetune,heavy,Arabphon,ABDEL WAHAB,data/real78/78_ed-hakee-wa-ghanee_abdel-wahab_gbia0475608a.mp3,3.62
+78_ed-hakee-wa-ghanee_abdel-wahab_gbia0475608b,finetune,heavy,Arabphon,ABDEL WAHAB,data/real78/78_ed-hakee-wa-ghanee_abdel-wahab_gbia0475608b.mp3,3.2
+78_hil-lou-sha-ah_ataba-elia-baida_gbia0475042b,finetune,heavy,Arabphon,Ataba; Elia Baida,data/real78/78_hil-lou-sha-ah_ataba-elia-baida_gbia0475042b.mp3,3.99
+78_i-sing-for-you-love_prof-elie-younes_gbia0498346b,finetune,heavy,Cairo Records,Prof. ELIE YOUNES,data/real78/78_i-sing-for-you-love_prof-elie-younes_gbia0498346b.mp3,4.31
+78_none-legible_orchestre-farid-el-atrache_gbia3015526a,finetune,heavy,Cairophon,Orchestre Farid El-Atrache,data/real78/78_none-legible_orchestre-farid-el-atrache_gbia3015526a.mp3,7.5
+78_none-legible_orchestre-farid-el-atrache_gbia3015526b,finetune,heavy,Cairophon,Orchestre Farid El-Atrache,data/real78/78_none-legible_orchestre-farid-el-atrache_gbia3015526b.mp3,8.09
+78_none-legible_orchestre-mohamed-abdel-wahab_gbia0542534a,finetune,heavy,Cairophon,Orchestre Mohamed Abdel Wahab,data/real78/78_none-legible_orchestre-mohamed-abdel-wahab_gbia0542534a.mp3,5.35
+78_none-legible_seham-refki_gbia3015527b,finetune,heavy,Cairophon,Seham Refki,data/real78/78_none-legible_seham-refki_gbia3015527b.mp3,9.67
+78_sitar-sindh-bhervei_pt-ravi-shankar-chatur-lal-thumri_gbia0187789b,finetune,heavy,His Master's Voice,Pt. Ravi Shankar; Chatur Lal; Thumri,data/real78/78_sitar-sindh-bhervei_pt-ravi-shankar-chatur-lal-thumri_gbia0187789b.mp3,11.02
+78_wayly-min-elgaram-2_louis-wardiny_gbia0524360b,finetune,heavy,Macksoud,Louis Wardiny,data/real78/78_wayly-min-elgaram-2_louis-wardiny_gbia0524360b.mp3,4.15
+78_zaynat-ya-bouzolof-1_louis-wardiny_gbia0524358a,finetune,heavy,Macksoud,Louis Wardiny,data/real78/78_zaynat-ya-bouzolof-1_louis-wardiny_gbia0524358a.mp3,4.02
+78_wayly-min-elgaram-1_louis-wardiny_gbia0524360a,finetune,heavy,Macksoud,Louis Wardiny,data/real78/78_wayly-min-elgaram-1_louis-wardiny_gbia0524360a.mp3,11.02
+78_fouady-ya-maleeha-2_wadeeh-bagdady_gbia0524354b,finetune,heavy,Macksoud,Wadeeh Bagdady,data/real78/78_fouady-ya-maleeha-2_wadeeh-bagdady_gbia0524354b.mp3,11.02
+78_biftikarak-iii_cheikh-sayed-el-safty-caire_gbia0378621a,finetune,heavy,Opera,"Cheikh Sayed el Safty, Caire",data/real78/78_biftikarak-iii_cheikh-sayed-el-safty-caire_gbia0378621a.mp3,10.98
+78_gazal-tourki_cheikh-abou-el-ela-mohamed_gbia0299715a,finetune,heavy,Opera Disc,Cheikh Abou el Ela Mohamed,data/real78/78_gazal-tourki_cheikh-abou-el-ela-mohamed_gbia0299715a.mp3,3.89
+78_bilbakht-kount-afteker_cheikh-abou-el-ela-mohamed_gbia0299715b,finetune,heavy,Opera Disc,Cheikh Abou el Ela Mohamed,data/real78/78_bilbakht-kount-afteker_cheikh-abou-el-ela-mohamed_gbia0299715b.mp3,4.08
+78_achkou-ila-allah-ile_cheikh-ahmed-eff-el-cheikh-syrie_gbia0299640b,finetune,heavy,Opera Disc,"Cheikh Ahmed Eff; El Cheikh, Syrie",data/real78/78_achkou-ila-allah-ile_cheikh-ahmed-eff-el-cheikh-syrie_gbia0299640b.mp3,7.32
+78_tahayart-warrahman-ii_cheikh-ahmed-cheikh-syrie_gbia0299674b,finetune,heavy,Opera Disc,"Cheikh Ahmed; Cheikh, Syrie",data/real78/78_tahayart-warrahman-ii_cheikh-ahmed-cheikh-syrie_gbia0299674b.mp3,3.66
+78_achkou-ila-allah-ii_cheikh-ahmend-eff-el-cheikh-syrie_gbia0299640a,finetune,heavy,Opera Disc,"Cheikh Ahmend Eff; El Cheikh, Syrie",data/real78/78_achkou-ila-allah-ii_cheikh-ahmend-eff-el-cheikh-syrie_gbia0299640a.mp3,10.84
+78_yeisch-wieschak-i_cheikh-sayed-safty-caire_gbia0299663a,finetune,heavy,Opera Disc,Cheikh Sayed Safty; Caire,data/real78/78_yeisch-wieschak-i_cheikh-sayed-safty-caire_gbia0299663a.mp3,10.82
+78_yeisch-wieschak-ii_cheikh-sayed-safty-caire_gbia0299663b,finetune,heavy,Opera Disc,Cheikh Sayed Safty; Caire,data/real78/78_yeisch-wieschak-ii_cheikh-sayed-safty-caire_gbia0299663b.mp3,11.02
+78_el-kamai-fil-melah-iii_cheikh-youssef-el-menialawi_gbia0299641a,finetune,heavy,Opera Disc,Cheikh Youssef El Menialawi,data/real78/78_el-kamai-fil-melah-iii_cheikh-youssef-el-menialawi_gbia0299641a.mp3,3.55
+78_el-kamal-fil-melah-iv_cheikh-youssef-el-menialawi_gbia0299641b,finetune,heavy,Opera Disc,Cheikh Youssef El Menialawi,data/real78/78_el-kamal-fil-melah-iv_cheikh-youssef-el-menialawi_gbia0299641b.mp3,3.61
+78_sahil-guefoun-i_cheikh-youssef-el-menialawi_gbia0299649a,finetune,heavy,Opera Disc,Cheikh Youssef El Menialawi,data/real78/78_sahil-guefoun-i_cheikh-youssef-el-menialawi_gbia0299649a.mp3,11.02
+78_gaddidi-ya-nafs-i_feu-cheikh-youssef-el-menialawi-caire_gbia0299369a,finetune,heavy,Opera Disc,Feu Cheikh Youssef El Menialawi; Caire,data/real78/78_gaddidi-ya-nafs-i_feu-cheikh-youssef-el-menialawi-caire_gbia0299369a.mp3,3.51
+78_gaddidi-ya-nafs-ii_feu-cheikh-youssef-el-menialawi-ciare_gbia0299369b,finetune,heavy,Opera Disc,Feu Cheikh Youssef El Menialawi; Ciare,data/real78/78_gaddidi-ya-nafs-ii_feu-cheikh-youssef-el-menialawi-ciare_gbia0299369b.mp3,3.42
+78_mayaztou-bein-gamaliha-i_feu-cheikh-youssef-el-menialawi_gbia0299642a,finetune,heavy,Opera Disc,Feu Cheikh Youssef el Menialawi,data/real78/78_mayaztou-bein-gamaliha-i_feu-cheikh-youssef-el-menialawi_gbia0299642a.mp3,11.02
+78_mayaztou-bein-gamaliha-ii_feu-cheikh-youssef-el-menialawi_gbia0299642b,finetune,heavy,Opera Disc,Feu Cheikh Youssef el Menialawi,data/real78/78_mayaztou-bein-gamaliha-ii_feu-cheikh-youssef-el-menialawi_gbia0299642b.mp3,3.64
+78_hatili-yamma-ii_zaki-eff-mourad-caire_gbia0299737b,finetune,heavy,Opera Disc,"Zaki Eff. Mourad, Caire",data/real78/78_hatili-yamma-ii_zaki-eff-mourad-caire_gbia0299737b.mp3,7.47
+78_ahlel-gharam-ischtakou_zaki-effendi-mourad-caire_gbia0299739b,finetune,heavy,Opera Disc,"Zaki Effendi Mourad, Caire",data/real78/78_ahlel-gharam-ischtakou_zaki-effendi-mourad-caire_gbia0299739b.mp3,3.94
+78_ya-ward-khad-iii_zaki-effendi-mourad-caire_gbia0299739a,finetune,heavy,Opera Disc,"Zaki Effendi Mourad, Caire",data/real78/78_ya-ward-khad-iii_zaki-effendi-mourad-caire_gbia0299739a.mp3,4.48
+78_none-legible_yousif-hatem-arourah_gbia0393403b,finetune,heavy,Alamphon,YOUSIF HATEM; AROURAH,data/real78/78_none-legible_yousif-hatem-arourah_gbia0393403b.mp3,4.76
+78_layta-lilbarraki-aynan-as-mahan_gbia0475037a,finetune,heavy,Arabphon,,data/real78/78_layta-lilbarraki-aynan-as-mahan_gbia0475037a.mp3,11.02
+78_lastu-malakan_gbia0475607b,finetune,heavy,Arabphon,,data/real78/78_lastu-malakan_gbia0475607b.mp3,11.02
+78_el-ghu-yum_abdel-wahab_gbia0475607a,finetune,heavy,Arabphon,ABDEL WAHAB,data/real78/78_el-ghu-yum_abdel-wahab_gbia0475607a.mp3,2.41
+78_ya-habib-ta-ala-el-hakni_asmahan_gbia0475039a,finetune,heavy,Arabphon,Asmahan,data/real78/78_ya-habib-ta-ala-el-hakni_asmahan_gbia0475039a.mp3,5.66
+78_zahleh-arouss-mouzayaneh_najeb-karam_gbia0524855a,finetune,heavy,Macksoud,Najeb Karam,data/real78/78_zahleh-arouss-mouzayaneh_najeb-karam_gbia0524855a.mp3,3.21
+78_anty-souryah-bilady-1_wadeeh-bagdady_gbia0524355a,finetune,heavy,Macksoud,Wadeeh Bagdady,data/real78/78_anty-souryah-bilady-1_wadeeh-bagdady_gbia0524355a.mp3,5.92
+78_anty-souryah-bilady-2_wadeeh-bagdady_gbia0524355b,finetune,heavy,Macksoud,Wadeeh Bagdady,data/real78/78_anty-souryah-bilady-2_wadeeh-bagdady_gbia0524355b.mp3,3.66
+78_aguibtou-lisay-el-dahr-i_abdel-hay-eff-hilmy_gbia0299679a,finetune,heavy,Opera Disc,Abdel Hay Eff. Hilmy,data/real78/78_aguibtou-lisay-el-dahr-i_abdel-hay-eff-hilmy_gbia0299679a.mp3,2.92
+78_yeisch-wieschak-iii_cheikh-sayed-safty-le-caire_gbia0299662a,finetune,heavy,Opera Disc,Cheikh Sayed Safty; Le Caire,data/real78/78_yeisch-wieschak-iii_cheikh-sayed-safty-le-caire_gbia0299662a.mp3,4.63
+78_fik-nas-ya-leil_cheikh-sayed-safty-le-caire_gbia0299662b,finetune,heavy,Opera Disc,Cheikh Sayed Safty; Le Caire,data/real78/78_fik-nas-ya-leil_cheikh-sayed-safty-le-caire_gbia0299662b.mp3,10.8
+78_gaddidi-ya-nafs-i_feu-cheikh-youssef-el-menialawi_gbia0299672a,finetune,heavy,Opera Disc,Feu Cheikh Youssef El Menialawi,data/real78/78_gaddidi-ya-nafs-i_feu-cheikh-youssef-el-menialawi_gbia0299672a.mp3,10.9
+78_gaddidi-ya-nafs-ii_feu-cheikh-youssef-el-menialawi_gbia0299672b,finetune,heavy,Opera Disc,Feu Cheikh Youssef El Menialawi,data/real78/78_gaddidi-ya-nafs-ii_feu-cheikh-youssef-el-menialawi_gbia0299672b.mp3,8.74
+78_none-legible_fareed-sabah_gbia0310712a,finetune,light,Al-chark,Fareed & Sabah,data/real78/78_none-legible_fareed-sabah_gbia0310712a.mp3,10.77
+78_ya-ghadia-alein_elie-baida-laure-dackache_gbia0393213a,finetune,light,Alamphon,Elie Baida & Laure Dackache,data/real78/78_ya-ghadia-alein_elie-baida-laure-dackache_gbia0393213a.mp3,10.94
+78_yam-elouyoun_jamili-matouk_gbia0393214a,finetune,light,Alamphon,JAMILI MATOUK,data/real78/78_yam-elouyoun_jamili-matouk_gbia0393214a.mp3,11.02
+78_yam-elouyoun_jamili-matouk_gbia0393214b,finetune,light,Alamphon,JAMILI MATOUK,data/real78/78_yam-elouyoun_jamili-matouk_gbia0393214b.mp3,10.94
+78_in-arabic_jazayer_gbia0073187a,finetune,light,Alamphon,Jazayer,data/real78/78_in-arabic_jazayer_gbia0073187a.mp3,5.81
+78_ahwa-badaweyah_karawan_gbia0393209b,finetune,light,Alamphon,KARAWAN,data/real78/78_ahwa-badaweyah_karawan_gbia0393209b.mp3,10.96
+78_ahwa-badaweyah_karawan_gbia0393209a,finetune,light,Alamphon,KARAWAN,data/real78/78_ahwa-badaweyah_karawan_gbia0393209a.mp3,10.95
+78_in-arabic_raks-jamili_gbia0073187b,finetune,light,Alamphon,Raks Jamili,data/real78/78_in-arabic_raks-jamili_gbia0073187b.mp3,4.5
+78_in-arabic_raks-waheeda_gbia0073186a,finetune,light,Alamphon,Raks Waheeda,data/real78/78_in-arabic_raks-waheeda_gbia0073186a.mp3,8.65
+78_in-arabic_raks-waheeda_gbia0073186b,finetune,light,Alamphon,Raks Waheeda,data/real78/78_in-arabic_raks-waheeda_gbia0073186b.mp3,6.34
+78_amer-khaddaj_yateir-fakartani_gbia0323693a,finetune,light,Alamphon,Yateir Fakartani,data/real78/78_amer-khaddaj_yateir-fakartani_gbia0323693a.mp3,10.96
+78_none-legible_yousif-tag-alia-atrache_gbia0323688b,finetune,light,Alamphon,Yousif Tag; Alia Atrache,data/real78/78_none-legible_yousif-tag-alia-atrache_gbia0323688b.mp3,10.9
+78_none-legible_yousif-tag-alia-atrache_gbia0323688a,finetune,light,Alamphon,Yousif Tag; Alia Atrache,data/real78/78_none-legible_yousif-tag-alia-atrache_gbia0323688a.mp3,10.79
+78_shouf-ya-ammi_jamili-matouk_gbia0475050a,finetune,light,Arabic,JAMILI MATOUK,data/real78/78_shouf-ya-ammi_jamili-matouk_gbia0475050a.mp3,7.46
+78_yama-nadate-2_om-kalsoum_gbia0475045b,finetune,light,Arabphon,Om-Kalsoum,data/real78/78_yama-nadate-2_om-kalsoum_gbia0475045b.mp3,11.02
+78_yama-nadate-1_om-kalsoum_gbia0475045a,finetune,light,Arabphon,Om-Kalsoum,data/real78/78_yama-nadate-1_om-kalsoum_gbia0475045a.mp3,5.49
+78_raks-el-guarey_om-kalthoum_gbia0475048b,finetune,light,Arabphon,Om-Kalthoum,data/real78/78_raks-el-guarey_om-kalthoum_gbia0475048b.mp3,10.86
+78_ana-gadi-lakhmiss_hadja-hemdaouia_gbia0059556b,finetune,light,Boussiphone,Hadja Hemdaouia,data/real78/78_ana-gadi-lakhmiss_hadja-hemdaouia_gbia0059556b.mp3,7.32
+78_i-have-something-to-explain_prof-elie-younes_gbia0498346a,finetune,light,Cairo Records,Prof. ELIE YOUNES,data/real78/78_i-have-something-to-explain_prof-elie-younes_gbia0498346a.mp3,4.59
+78_none-legible_mohamed-addel-wahab_gbia0498345b,finetune,light,Cairophon,MOHAMED ADDEL WAHAB,data/real78/78_none-legible_mohamed-addel-wahab_gbia0498345b.mp3,5.08
+78_none-legible_mohamed-addel-wahab-elhob-elawel_gbia0498345a,finetune,light,Cairophon,MOHAMED ADDEL WAHAB; ELHOB ELAWEL,data/real78/78_none-legible_mohamed-addel-wahab-elhob-elawel_gbia0498345a.mp3,11.02
+78_none-legible_orchestre-mohamed-abd-el-wahab-al-maadi_gbia0498344a,finetune,light,Cairophon,Orchestre Mohamed Abd-el-Wahab; AL MAADI,data/real78/78_none-legible_orchestre-mohamed-abd-el-wahab-al-maadi_gbia0498344a.mp3,10.93
+78_none-legible_orchestre-mohamed-abd-el-wahab-al-mamalik_gbia0498344b,finetune,light,Cairophon,Orchestre Mohamed Abd-el-Wahab; AL MAMALIK,data/real78/78_none-legible_orchestre-mohamed-abd-el-wahab-al-mamalik_gbia0498344b.mp3,6.13
+78_none-legible_orchestre-mohamed-abdel-wahab_gbia0378157b,finetune,light,Cairophon,Orchestre Mohamed Abdel Wahab,data/real78/78_none-legible_orchestre-mohamed-abdel-wahab_gbia0378157b.mp3,6.38
+78_none-legible_orchestre-mohamed-abdel-wahab_gbia0378157a,finetune,light,Cairophon,Orchestre Mohamed Abdel Wahab,data/real78/78_none-legible_orchestre-mohamed-abdel-wahab_gbia0378157a.mp3,5.75
+78_none-legible_orchestre-prof-moh-abd-el-wahab_gbia0378160a,finetune,light,Cairophon,Orchestre Prof. Moh. Abd el Wahab,data/real78/78_none-legible_orchestre-prof-moh-abd-el-wahab_gbia0378160a.mp3,8.38
+78_none-legible_orchestre-prof-moh-abd-el-wahab_gbia0378160b,finetune,light,Cairophon,Orchestre Prof. Moh. Abd el Wahab,data/real78/78_none-legible_orchestre-prof-moh-abd-el-wahab_gbia0378160b.mp3,11.02
+78_none-legible_orchestre-prof-mohamed-abdel-wahab_gbia0378161b,finetune,light,Cairophon,Orchestre Prof. Mohamed Abdel-Wahab,data/real78/78_none-legible_orchestre-prof-mohamed-abdel-wahab_gbia0378161b.mp3,9.93
+78_none-legible_orchestre-prof-mohamed-abdel-wahab_gbia0378161a,finetune,light,Cairophon,Orchestre Prof. Mohamed Abdel-Wahab,data/real78/78_none-legible_orchestre-prof-mohamed-abdel-wahab_gbia0378161a.mp3,5.18
+78_2-song-of-the-month-of-fasting-ramadan_eliya-baida-and-group_gbia8000234ad,finetune,light,Ethnic Folkways Library,Eliya Baida and group,data/real78/78_2-song-of-the-month-of-fasting-ramadan_eliya-baida-and-group_gbia8000234ad.mp3,10.94
+78_marmar-zamani_sit-bahia-el-biba_gbia0060996a,finetune,light,Gramophone,Sit Bahia el Biba,data/real78/78_marmar-zamani_sit-bahia-el-biba_gbia0060996a.mp3,6.68
+78_none-legible_najeeba-morad-yam-elabayah_gbia0498285a,finetune,light,Morad,NAJEEBA MORAD; YAM ELABAYAH,data/real78/78_none-legible_najeeba-morad-yam-elabayah_gbia0498285a.mp3,3.5
+78_none-legible_gbia0406812a,finetune,light,None legible,,data/real78/78_none-legible_gbia0406812a.mp3,4.01
+78_none-legible_gbia0406812b,finetune,light,None legible,,data/real78/78_none-legible_gbia0406812b.mp3,4.24
+78_none-legible_ya-khofy-bodak-fareed-al-atrash_gbia0406813b,finetune,light,None legible,YA KHOFY BODAK; Fareed Al Atrash,data/real78/78_none-legible_ya-khofy-bodak-fareed-al-atrash_gbia0406813b.mp3,10.95
+78_none-legible_ya-khofy-bodak-fareed-al-atrash_gbia0406813a,finetune,light,None legible,YA KHOFY BODAK; Fareed Al Atrash,data/real78/78_none-legible_ya-khofy-bodak-fareed-al-atrash_gbia0406813a.mp3,10.87
+78_doub-oua-jinn_fouad-zeidane_gbia0402062a,finetune,light,Parlophone,FOUAD ZEIDANE,data/real78/78_doub-oua-jinn_fouad-zeidane_gbia0402062a.mp3,11.02
+78_none-legible_noor-el-hoda_gbia0473797b,finetune,light,Salwa,NOOR EL HODA,data/real78/78_none-legible_noor-el-hoda_gbia0473797b.mp3,10.81
+78_none-legible_noor-el-hoda_gbia0473797a,finetune,light,Salwa,NOOR EL HODA,data/real78/78_none-legible_noor-el-hoda_gbia0473797a.mp3,10.84
+78_arabic-folksongs-part-i_danny-thomas-toufic-barham_gbia0463310a,finetune,light,St. Jude Hospital Foundation,DANNY THOMAS; TOUFIC BARHAM,data/real78/78_arabic-folksongs-part-i_danny-thomas-toufic-barham_gbia0463310a.mp3,11.02
+78_arabic-folksongs_danny-thomas-toufic-barham_gbia0435883b,finetune,light,St. Jude Hospital Foundation,DANNY THOMAS; TOUFIC BARHAM,data/real78/78_arabic-folksongs_danny-thomas-toufic-barham_gbia0435883b.mp3,11.01
+78_arabic-folksongs_danny-thomas-toufic-barham_gbia0473796a,finetune,light,St. Jude Hospital Foundation,DANNY THOMAS; TOUFIC BARHAM,data/real78/78_arabic-folksongs_danny-thomas-toufic-barham_gbia0473796a.mp3,3.88
+78_arabic-folksongs-part-ii_danny-thomas-toufic-barham_gbia0463310b,finetune,light,St. Jude Hospital Foundation,DANNY THOMAS; TOUFIC BARHAM,data/real78/78_arabic-folksongs-part-ii_danny-thomas-toufic-barham_gbia0463310b.mp3,10.95
+78_arabic-folksongs_danny-thomas-toufic-barham_gbia0435883a,finetune,light,St. Jude Hospital Foundation,DANNY THOMAS; TOUFIC BARHAM,data/real78/78_arabic-folksongs_danny-thomas-toufic-barham_gbia0435883a.mp3,7.24
+78_ya-rayiha-al-ain_russell-bunai_gbia0465242a,finetune,light,Star Of The East,RUSSELL BUNAI,data/real78/78_ya-rayiha-al-ain_russell-bunai_gbia0465242a.mp3,10.83
+78_ya-rayiha-al-ain_russell-bunai_gbia0465242b,finetune,light,Star Of The East,RUSSELL BUNAI,data/real78/78_ya-rayiha-al-ain_russell-bunai_gbia0465242b.mp3,10.84
+78_none-legible_gbia0396773a,finetune,light,Voix de L'Orient,,data/real78/78_none-legible_gbia0396773a.mp3,10.71
+78_karawan_gamazni-hsein_gbia0073184a,finetune,light,Alamphon,Gamazni Hsein,data/real78/78_karawan_gamazni-hsein_gbia0073184a.mp3,9.93
+78_karawan_gamazni-hsein_gbia0073184b,finetune,light,Alamphon,Gamazni Hsein,data/real78/78_karawan_gamazni-hsein_gbia0073184b.mp3,11.02
+78_hayen-darb-elsaif_sana_gbia0393205b,finetune,light,Alamphon,SANA,data/real78/78_hayen-darb-elsaif_sana_gbia0393205b.mp3,10.97
+78_hayen-darb-elsaif_sana_gbia0393205a,finetune,light,Alamphon,SANA,data/real78/78_hayen-darb-elsaif_sana_gbia0393205a.mp3,10.95
+78_sahertu-min-hu-el-la-yali-abdul-wahab_gbia0475040b,finetune,light,Arabphon,,data/real78/78_sahertu-min-hu-el-la-yali-abdul-wahab_gbia0475040b.mp3,4.34
+78_ya-fu-adey-ghan-ney_gbia0475047a,finetune,light,Arabphon,,data/real78/78_ya-fu-adey-ghan-ney_gbia0475047a.mp3,4.26
+78_al-kasr-mahjour_om-kalsoum_gbia0475046a,finetune,light,Arabphon,OM KALSOUM,data/real78/78_al-kasr-mahjour_om-kalsoum_gbia0475046a.mp3,10.63
+78_al-kasr-mahjour_om-kalsoum_gbia0475046b,finetune,light,Arabphon,OM KALSOUM,data/real78/78_al-kasr-mahjour_om-kalsoum_gbia0475046b.mp3,10.76
+78_none-legible_prof-mohamed-abd-el-wahab_gbia0378158b,finetune,light,Cairophon,Prof. Mohamed Abd-el-Wahab,data/real78/78_none-legible_prof-mohamed-abd-el-wahab_gbia0378158b.mp3,11.02
+78_ya-rabbi_sabah_gbia0285724b,finetune,light,Pyramid,Sabah,data/real78/78_ya-rabbi_sabah_gbia0285724b.mp3,6.44
+78_none-legible_asmahan_gbia0393198b,finetune,medium,Alamphon,Asmahan,data/real78/78_none-legible_asmahan_gbia0393198b.mp3,6.37
+78_ya-ghadia-alein_elie-baida-laure-dackache_gbia0393213b,finetune,medium,Alamphon,Elie Baida & Laure Dackache,data/real78/78_ya-ghadia-alein_elie-baida-laure-dackache_gbia0393213b.mp3,5.52
+78_none-legible_prof-mohamed-abdel-wahab_gbia0323691b,finetune,medium,Alamphon,Prof. Mohamed Abdel-Wahab,data/real78/78_none-legible_prof-mohamed-abdel-wahab_gbia0323691b.mp3,3.67
+78_none-legible_prof-mohamed-abdel-wahab_gbia0323691a,finetune,medium,Alamphon,Prof. Mohamed Abdel-Wahab,data/real78/78_none-legible_prof-mohamed-abdel-wahab_gbia0323691a.mp3,3.52
+78_amer-khaddaj_yateir-fakartani_gbia0323693b,finetune,medium,Alamphon,Yateir Fakartani,data/real78/78_amer-khaddaj_yateir-fakartani_gbia0323693b.mp3,10.89
+78_shouf-ya-ammi_jamili-matouk_gbia0475050b,finetune,medium,Arabic,JAMILI MATOUK,data/real78/78_shouf-ya-ammi_jamili-matouk_gbia0475050b.mp3,10.9
+78_heila-heila-hob_gbia0475033a,finetune,medium,Arabphon,,data/real78/78_heila-heila-hob_gbia0475033a.mp3,5.05
+78_listen-to-me_nour-el-hoda_gbia0475034b,finetune,medium,Arabphon,Nour El Hoda,data/real78/78_listen-to-me_nour-el-hoda_gbia0475034b.mp3,11.02
+78_none-legible_arooft-min-aynak-hooby-abdel-hai-youssef_gbia0498339b,finetune,medium,Cairo Records,Arooft Min Aynak Hooby; Abdel Hai Youssef,data/real78/78_none-legible_arooft-min-aynak-hooby-abdel-hai-youssef_gbia0498339b.mp3,4.25
+78_none-legible_saleem-kateer-abdel-hai-youssef_gbia0498339a,finetune,medium,Cairo Records,Saleem Kateer; Abdel Hai Youssef,data/real78/78_none-legible_saleem-kateer-abdel-hai-youssef_gbia0498339a.mp3,4.36
+78_none-legible_orchestre-mohamed-abd-el-wahab_gbia0276134a,finetune,medium,Cairophon,Orchestre Mohamed Abd-el-Wahab,data/real78/78_none-legible_orchestre-mohamed-abd-el-wahab_gbia0276134a.mp3,11.02
+78_none-legible_orchestre-mohamed-abdel-wahab_gbia0542534b,finetune,medium,Cairophon,Orchestre Mohamed Abdel Wahab,data/real78/78_none-legible_orchestre-mohamed-abdel-wahab_gbia0542534b.mp3,7.14
+78_none-legible_orchestre-prof-mohamed-abd-el-wahab_gbia0276134b,finetune,medium,Cairophon,Orchestre Prof. Mohamed Abd-el-Wahab,data/real78/78_none-legible_orchestre-prof-mohamed-abd-el-wahab_gbia0276134b.mp3,1.99
+78_none-legible_seham-refki_gbia3015527a,finetune,medium,Cairophon,Seham Refki,data/real78/78_none-legible_seham-refki_gbia3015527a.mp3,10.89
+78_1-love-song_abbas-balaida_gbia8000234ae,finetune,medium,Ethnic Folkways Library,Abbas Balaida,data/real78/78_1-love-song_abbas-balaida_gbia8000234ae.mp3,4.94
+78_in-raakom-habibi_sit-bahia-el-biba_gbia0060996b,finetune,medium,Gramophone,Sit Bahia el Biba,data/real78/78_in-raakom-habibi_sit-bahia-el-biba_gbia0060996b.mp3,10.96
+78_souriya-el-watan-1_louis-wardiny_gbia0524359a,finetune,medium,Macksoud,Louis Wardiny,data/real78/78_souriya-el-watan-1_louis-wardiny_gbia0524359a.mp3,1.96
+78_zaynat-ya-bouzolof-2_louis-wardiny_gbia0524358b,finetune,medium,Macksoud,Louis Wardiny,data/real78/78_zaynat-ya-bouzolof-2_louis-wardiny_gbia0524358b.mp3,5.8
+78_yaboo-eyoun-dablana-2_louis-wardiny_gbia0524357b,finetune,medium,Macksoud,Louis Wardiny,data/real78/78_yaboo-eyoun-dablana-2_louis-wardiny_gbia0524357b.mp3,4.12
+78_yaboo-eyoun-dablana-1_louis-wardiny_gbia0524357a,finetune,medium,Macksoud,Louis Wardiny,data/real78/78_yaboo-eyoun-dablana-1_louis-wardiny_gbia0524357a.mp3,6.76
+78_souriya-el-watan-2_louis-wardiny_gbia0524359b,finetune,medium,Macksoud,Louis Wardiny,data/real78/78_souriya-el-watan-2_louis-wardiny_gbia0524359b.mp3,3.84
+78_fouady-ya-maleeha-1_wadeeh-bagdady_gbia0524354a,finetune,medium,Macksoud,Wadeeh Bagdady,data/real78/78_fouady-ya-maleeha-1_wadeeh-bagdady_gbia0524354a.mp3,3.52
+78_none-legible_yanas-yawadi_gbia0499090a,finetune,medium,None legible,YANAS YAWADI,data/real78/78_none-legible_yanas-yawadi_gbia0499090a.mp3,4.16
+78_none-legible_yanas-yawadi_gbia0499090b,finetune,medium,None legible,YANAS YAWADI,data/real78/78_none-legible_yanas-yawadi_gbia0499090b.mp3,1.0
+78_biftikarak-iv_cheikh-sayed-el-safty-caire_gbia0378621b,finetune,medium,Opera,"Cheikh Sayed el Safty, Caire",data/real78/78_biftikarak-iv_cheikh-sayed-el-safty-caire_gbia0378621b.mp3,3.54
+78_sahil-guefoun-ii_cheikh-youssef-el-menialawi_gbia0299649b,finetune,medium,Opera Disc,Cheikh Youssef El Menialawi,data/real78/78_sahil-guefoun-ii_cheikh-youssef-el-menialawi_gbia0299649b.mp3,10.77
+78_hatili-yamma-i_zaki-eff-mourad-caire_gbia0299737a,finetune,medium,Opera Disc,"Zaki Eff. Mourad, Caire",data/real78/78_hatili-yamma-i_zaki-eff-mourad-caire_gbia0299737a.mp3,10.76
+78_doub-oua-jinn_fouad-zeidane_gbia0402062b,finetune,medium,Parlophone,FOUAD ZEIDANE,data/real78/78_doub-oua-jinn_fouad-zeidane_gbia0402062b.mp3,6.47
+78_arabic-folksongs_danny-thomas-toufic-barham_gbia0473796b,finetune,medium,St. Jude Hospital Foundation,DANNY THOMAS; TOUFIC BARHAM,data/real78/78_arabic-folksongs_danny-thomas-toufic-barham_gbia0473796b.mp3,5.8
+78_none-legible_gbia0396773b,finetune,medium,Voix de L'Orient,,data/real78/78_none-legible_gbia0396773b.mp3,10.84
+78_shi-behaier_omar-zenni_gbia0393202b,finetune,medium,Alamphon,OMAR ZENNI,data/real78/78_shi-behaier_omar-zenni_gbia0393202b.mp3,9.11
+78_shi-behaier_omar-zenni_gbia0393202a,finetune,medium,Alamphon,OMAR ZENNI,data/real78/78_shi-behaier_omar-zenni_gbia0393202a.mp3,8.34
+78_none-legible_prof-mohamed-abdel-wahab_gbia0323687a,finetune,medium,Alamphon,Prof. Mohamed Abdel-Wahab,data/real78/78_none-legible_prof-mohamed-abdel-wahab_gbia0323687a.mp3,11.02
+78_none-legible_prof-mohamed-abdel-wahab_gbia0323687b,finetune,medium,Alamphon,Prof. Mohamed Abdel-Wahab,data/real78/78_none-legible_prof-mohamed-abdel-wahab_gbia0323687b.mp3,3.85
+78_nizlet-albahir_sana-amer_gbia0393206b,finetune,medium,Alamphon,SANA & AMER,data/real78/78_nizlet-albahir_sana-amer_gbia0393206b.mp3,10.38
+78_nizlet-albahir_sana-amer_gbia0393206a,finetune,medium,Alamphon,SANA & AMER,data/real78/78_nizlet-albahir_sana-amer_gbia0393206a.mp3,5.11
+78_none-legible_yousif-hatem-arourah_gbia0393403a,finetune,medium,Alamphon,YOUSIF HATEM; AROURAH,data/real78/78_none-legible_yousif-hatem-arourah_gbia0393403a.mp3,3.53
+78_ya-fu-adey-ghan-ney_gbia0475047b,finetune,medium,Arabphon,,data/real78/78_ya-fu-adey-ghan-ney_gbia0475047b.mp3,11.02
+78_sahertu-min-hu-el-la-yali-abdul-wahab_gbia0475040a,finetune,medium,Arabphon,,data/real78/78_sahertu-min-hu-el-la-yali-abdul-wahab_gbia0475040a.mp3,11.02
+78_layta-lilbarraki-aynan-as-mahan_gbia0475037b,finetune,medium,Arabphon,,data/real78/78_layta-lilbarraki-aynan-as-mahan_gbia0475037b.mp3,4.23
+78_amana-ya-bul-bul_abdel-qader_gbia0475035b,finetune,medium,Arabphon,ABDEL QADER,data/real78/78_amana-ya-bul-bul_abdel-qader_gbia0475035b.mp3,11.02
+78_amana-ya-bul-bul_abdel-qader_gbia0475035a,finetune,medium,Arabphon,ABDEL QADER,data/real78/78_amana-ya-bul-bul_abdel-qader_gbia0475035a.mp3,4.1
+78_alaika-salat-alah-wa-salamo_asmahan_gbia0475038a,finetune,medium,Arabphon,Asmahan,data/real78/78_alaika-salat-alah-wa-salamo_asmahan_gbia0475038a.mp3,2.35
+78_ya-habib-ta-ala-el-hakni_asmahan_gbia0475039b,finetune,medium,Arabphon,Asmahan,data/real78/78_ya-habib-ta-ala-el-hakni_asmahan_gbia0475039b.mp3,9.18
+78_alaika-salat-alah-wa-salamo_asmahan_gbia0475038b,finetune,medium,Arabphon,Asmahan,data/real78/78_alaika-salat-alah-wa-salamo_asmahan_gbia0475038b.mp3,11.02
+78_none-legible_prof-mohamed-abd-el-wahab_gbia0378158a,finetune,medium,Cairophon,Prof. Mohamed Abd-el-Wahab,data/real78/78_none-legible_prof-mohamed-abd-el-wahab_gbia0378158a.mp3,5.8
+78_violin-solo-bird-imitation_n-karacand_gbia0524855b,finetune,medium,Macksoud,N. Karacand,data/real78/78_violin-solo-bird-imitation_n-karacand_gbia0524855b.mp3,3.48
+78_none-legible_gbia0307079b,finetune,medium,Opera Disc,,data/real78/78_none-legible_gbia0307079b.mp3,3.69
+78_none-legible_gbia0307079a,finetune,medium,Opera Disc,,data/real78/78_none-legible_gbia0307079a.mp3,2.11
+78_aguibtou-lisay-el-dahr-ii_abdel-hay-eff-hilmy_gbia0299679b,finetune,medium,Opera Disc,Abdel Hay Eff. Hilmy,data/real78/78_aguibtou-lisay-el-dahr-ii_abdel-hay-eff-hilmy_gbia0299679b.mp3,2.93
+78_lissan-el-dam-i_cheikh-youssef-el-menialawi_gbia0299689a,finetune,medium,Opera Disc,Cheikh Youssef el Menialawi,data/real78/78_lissan-el-dam-i_cheikh-youssef-el-menialawi_gbia0299689a.mp3,5.68
+78_lissan-el-dam-ii_cheikh-youssef-el-menialawi_gbia0299689b,finetune,medium,Opera Disc,Cheikh Youssef el Menialawi,data/real78/78_lissan-el-dam-ii_cheikh-youssef-el-menialawi_gbia0299689b.mp3,10.8
+78_havvel-havvel_mohamet-salman_gbia0285724a,finetune,medium,Pyramid,Mohamet Salman,data/real78/78_havvel-havvel_mohamet-salman_gbia0285724a.mp3,10.95
+78_mohamad-shamkh_mal-albak-alaya_gbia0073185a,test,heavy,Alamphon,Mal Albak Alaya,data/real78/78_mohamad-shamkh_mal-albak-alaya_gbia0073185a.mp3,
+78_none-legible_prof-mohamed-abdel-wahab_gbia0393203a,test,heavy,Alamphon,Prof. Mohamed Abdel-Wahab,data/real78/78_none-legible_prof-mohamed-abdel-wahab_gbia0393203a.mp3,
+78_as-ahar-wa-abat_gbia0310714b,test,heavy,Arabphon,,data/real78/78_as-ahar-wa-abat_gbia0310714b.mp3,
+78_none-legible_prof-moh-abdel-wahab_gbia0299894b,test,heavy,Baidaphon,Prof. Moh.; Abdel; Wahab,data/real78/78_none-legible_prof-moh-abdel-wahab_gbia0299894b.mp3,
+78_none-legible_prof-moh-abdel-wahab_gbia0299894a,test,heavy,Baidaphon,Prof. Moh.; Abdel; Wahab,data/real78/78_none-legible_prof-moh-abdel-wahab_gbia0299894a.mp3,
+78_dar-el-bachayer-ii_mohamed-eff-abdel-wahhab_gbia0322518b,test,heavy,His Master's Voice,Mohamed Eff. Abdel Wahhab,data/real78/78_dar-el-bachayer-ii_mohamed-eff-abdel-wahhab_gbia0322518b.mp3,
+78_dar-el-bachayer_mohamed-eff-abdel-wahhab_gbia0322518a,test,heavy,His Master's Voice,Mohamed Eff. Abdel Wahhab,data/real78/78_dar-el-bachayer_mohamed-eff-abdel-wahhab_gbia0322518a.mp3,
+78_sahil-guefoun-i_cheikh-youssef-el-menialawi-caire_gbia0299355a,test,heavy,"Monarch Record ""Gramophone""",Cheikh Youssef El Menialawi; CAIRE,data/real78/78_sahil-guefoun-i_cheikh-youssef-el-menialawi-caire_gbia0299355a.mp3,
+78_sahil-guefoun-ii_cheikh-youssef-el-menialawi-caire_gbia0299355b,test,heavy,"Monarch Record ""Gramophone""",Cheikh Youssef El Menialawi; CAIRE,data/real78/78_sahil-guefoun-ii_cheikh-youssef-el-menialawi-caire_gbia0299355b.mp3,
+78_min-abi-ma-ahwa-i_cheikh-sayed-safty-caire_gbia0299738a,test,heavy,Opera Disc,"Cheikh Sayed Safty, Caire",data/real78/78_min-abi-ma-ahwa-i_cheikh-sayed-safty-caire_gbia0299738a.mp3,
+78_bifticarak-eh-yefidak-ii_feu-cheikh-youssef-el-menialawi_gbia0297717b,test,heavy,Opera Disc,Feu Cheikh Youssef El Menialawi,data/real78/78_bifticarak-eh-yefidak-ii_feu-cheikh-youssef-el-menialawi_gbia0297717b.mp3,
+78_bifticarak-eh-yefidak-i_feu-cheikh-youssef-el-menialawi_gbia0297717a,test,heavy,Opera Disc,Feu Cheikh Youssef El Menialawi,data/real78/78_bifticarak-eh-yefidak-i_feu-cheikh-youssef-el-menialawi_gbia0297717a.mp3,
+78_none-legible_layali-nahawand-ii-cheikh-abou-el-ela-mohamed-caire_gbia0299707b,test,heavy,Opera Disc,"Layali Nahawand II; Cheikh Abou el Ela Mohamed, Caire",data/real78/78_none-legible_layali-nahawand-ii-cheikh-abou-el-ela-mohamed-caire_gbia0299707b.mp3,
+78_ilzam-bab-rabbak-ii_mahmoud-el-boulaki-caire_gbia0299665b,test,heavy,Opera Disc,Mahmoud el Boulaki; Caire,data/real78/78_ilzam-bab-rabbak-ii_mahmoud-el-boulaki-caire_gbia0299665b.mp3,
+78_ilzam-bab-rabbak-i_mahmoud-el-boulaki-caire_gbia0299665a,test,heavy,Opera Disc,Mahmoud el Boulaki; Caire,data/real78/78_ilzam-bab-rabbak-i_mahmoud-el-boulaki-caire_gbia0299665a.mp3,
+78_ya-maria-ii_zaki-eff-mourad-caire_gbia0302662b,test,heavy,Opera Disc,"Zaki Eff, Mourad, Caire",data/real78/78_ya-maria-ii_zaki-eff-mourad-caire_gbia0302662b.mp3,
+78_where-is-my-love_m-karady-wayne-el-habib_gbia0323692b,test,light,Al-chark,M. Karady; WAYNE EL HABIB,data/real78/78_where-is-my-love_m-karady-wayne-el-habib_gbia0323692b.mp3,
+78_where-is-my-love_m-karady-wayne-el-habib_gbia0323692a,test,light,Al-chark,M. Karady; WAYNE EL HABIB,data/real78/78_where-is-my-love_m-karady-wayne-el-habib_gbia0323692a.mp3,
+78_dakhl-ouyounak_karawan_gbia0393211b,test,light,Alamphon,KARAWAN,data/real78/78_dakhl-ouyounak_karawan_gbia0393211b.mp3,
+78_lila-yalila_sana-amer_gbia0393207a,test,light,Alamphon,SANA & AMER,data/real78/78_lila-yalila_sana-amer_gbia0393207a.mp3,
+78_lila-yalila_sana-amer_gbia0393207b,test,light,Alamphon,SANA & AMER,data/real78/78_lila-yalila_sana-amer_gbia0393207b.mp3,
+78_yawardeen_sana-elsaghira_gbia0393210b,test,light,Alamphon,SANA ELSAGHIRA,data/real78/78_yawardeen_sana-elsaghira_gbia0393210b.mp3,
+78_title-in-arabic_gbia0059558a,test,light,Boussiphone,,data/real78/78_title-in-arabic_gbia0059558a.mp3,
+78_title-in-arabic_gbia0059558b,test,light,Boussiphone,,data/real78/78_title-in-arabic_gbia0059558b.mp3,
+78_aouili-chibani_hadja-hemdaouia_gbia0059557a,test,light,Boussiphone,Hadja Hemdaouia,data/real78/78_aouili-chibani_hadja-hemdaouia_gbia0059557a.mp3,
+78_aouili-chibani_hadja-hemdaouia_gbia0059557b,test,light,Boussiphone,Hadja Hemdaouia,data/real78/78_aouili-chibani_hadja-hemdaouia_gbia0059557b.mp3,
+78_none-legible_orchestre-prof-mohamed-abdel-wahab_gbia0378162b,test,light,Cairophon,Orchestre Prof. Mohamed Abdel-Wahab,data/real78/78_none-legible_orchestre-prof-mohamed-abdel-wahab_gbia0378162b.mp3,
+78_none-legible_orchestre-prof-mohamed-abdel-wahab_gbia0378162a,test,light,Cairophon,Orchestre Prof. Mohamed Abdel-Wahab,data/real78/78_none-legible_orchestre-prof-mohamed-abdel-wahab_gbia0378162a.mp3,
+78_nour-el-houda-part-1_ala-oum-el-manadili_gbia0396770a,test,light,Voix de L'Orient,ALA OUM EL MANADILI,data/real78/78_nour-el-houda-part-1_ala-oum-el-manadili_gbia0396770a.mp3,
+78_sabah-part-1_lamine-biddi-aati-galbi_gbia0396771a,test,light,Voix de L'Orient,LAMINE BIDDI AATI GALBI,data/real78/78_sabah-part-1_lamine-biddi-aati-galbi_gbia0396771a.mp3,
+78_sabah-part-2_lamine-biddi-aati-galbi_gbia0396771b,test,light,Voix de L'Orient,LAMINE BIDDI AATI GALBI,data/real78/78_sabah-part-2_lamine-biddi-aati-galbi_gbia0396771b.mp3,
+78_none-legible_asmahan_gbia0323690b,test,light,Alamphon,Asmahan,data/real78/78_none-legible_asmahan_gbia0323690b.mp3,
+78_allomah-illomah_wadih-elsafi_gbia0393212a,test,light,Alamphon,WADIH ELSAFI,data/real78/78_allomah-illomah_wadih-elsafi_gbia0393212a.mp3,
+78_min-aouilha_jamili-matouk_gbia0393230a,test,medium,Alamphon,JAMILI MATOUK,data/real78/78_min-aouilha_jamili-matouk_gbia0393230a.mp3,
+78_min-aouilha_jamili-matouk_gbia0393230b,test,medium,Alamphon,JAMILI MATOUK,data/real78/78_min-aouilha_jamili-matouk_gbia0393230b.mp3,
+78_dakhl-ouyounak_karawan_gbia0393211a,test,medium,Alamphon,KARAWAN,data/real78/78_dakhl-ouyounak_karawan_gbia0393211a.mp3,
+78_mohamad-shamkh_mal-albak-alaya_gbia0073185b,test,medium,Alamphon,Mal Albak Alaya,data/real78/78_mohamad-shamkh_mal-albak-alaya_gbia0073185b.mp3,
+78_none-legible_prof-mohamed-abdel-wahab_gbia0393203b,test,medium,Alamphon,Prof. Mohamed Abdel-Wahab,data/real78/78_none-legible_prof-mohamed-abdel-wahab_gbia0393203b.mp3,
+78_yawardeen_sana-elsaghira_gbia0393210a,test,medium,Alamphon,SANA ELSAGHIRA,data/real78/78_yawardeen_sana-elsaghira_gbia0393210a.mp3,
+78_as-ahar-wa-abat_gbia0310714a,test,medium,Arabphon,,data/real78/78_as-ahar-wa-abat_gbia0310714a.mp3,
+78_none-legible_farid-el-atrche-esmat-abdek-alim_gbia0378159b,test,medium,Cairophon,Farid El Atrche & Esmat Abdek-Alim,data/real78/78_none-legible_farid-el-atrche-esmat-abdek-alim_gbia0378159b.mp3,
+78_none-legible_farid-el-atrche-esmat-abdek-alim_gbia0378159a,test,medium,Cairophon,Farid El Atrche & Esmat Abdek-Alim,data/real78/78_none-legible_farid-el-atrche-esmat-abdek-alim_gbia0378159a.mp3,
+78_karan-dewan_naushad-d-n-madhok_gbia0123090b,test,medium,His Master's Voice,Naushad; D. N. Madhok,data/real78/78_karan-dewan_naushad-d-n-madhok_gbia0123090b.mp3,
+78_manjoo_naushad-d-n-madhok_gbia0123090a,test,medium,His Master's Voice,Naushad; D. N. Madhok,data/real78/78_manjoo_naushad-d-n-madhok_gbia0123090a.mp3,
+78_min-abi-ma-ahwa-ii_cheikh-sayed-safty-caire_gbia0299738b,test,medium,Opera Disc,"Cheikh Sayed Safty, Caire",data/real78/78_min-abi-ma-ahwa-ii_cheikh-sayed-safty-caire_gbia0299738b.mp3,
+78_layali_layali-nahawand-i-cheikh-abou-el-ela-mohamed-caire_gbia0299707a,test,medium,Opera Disc,"Layali Nahawand I; Cheikh Abou el Ela Mohamed, Caire",data/real78/78_layali_layali-nahawand-i-cheikh-abou-el-ela-mohamed-caire_gbia0299707a.mp3,
+78_ya-maria-i_zaki-eff-mourad-caire_gbia0302662a,test,medium,Opera Disc,"Zaki Eff, Mourad, Caire",data/real78/78_ya-maria-i_zaki-eff-mourad-caire_gbia0302662a.mp3,
+78_nour-el-houda-part-2_ala-oum-el-manadili_gbia0396770b,test,medium,Voix de L'Orient,ALA OUM EL MANADILI,data/real78/78_nour-el-houda-part-2_ala-oum-el-manadili_gbia0396770b.mp3,
+78_none-legible_asmahan_gbia0323690a,test,medium,Alamphon,Asmahan,data/real78/78_none-legible_asmahan_gbia0323690a.mp3,
+78_sakrat-elomr_george-farah_gbia0393208a,test,medium,Alamphon,George Farah,data/real78/78_sakrat-elomr_george-farah_gbia0393208a.mp3,
+78_sakrat-elomr_george-farah_gbia0393208b,test,medium,Alamphon,George Farah,data/real78/78_sakrat-elomr_george-farah_gbia0393208b.mp3,
+78_none-legible_jamili-matouk_gbia0393215b,test,medium,Alamphon,JAMILI MATOUK,data/real78/78_none-legible_jamili-matouk_gbia0393215b.mp3,
+78_allomah-illomah_wadih-elsafi_gbia0393212b,test,medium,Alamphon,WADIH ELSAFI,data/real78/78_allomah-illomah_wadih-elsafi_gbia0393212b.mp3,
+78_none-legible_elie-baida-karima-ahmad_gbia0393204a,finetune,heavy,Alamphon,Elie Baida & Karima Ahmad,data/real78/78_none-legible_elie-baida-karima-ahmad_gbia0393204a.mp3,5.29
+78_none-legible_jamili-matouk_gbia0393215a,finetune,heavy,Alamphon,JAMILI MATOUK,data/real78/78_none-legible_jamili-matouk_gbia0393215a.mp3,9.08
+78_none-legible_gbia0524364b,finetune,heavy,Maloof,,data/real78/78_none-legible_gbia0524364b.mp3,3.56
+78_none-legible_gbia0524364a,finetune,heavy,Maloof,,data/real78/78_none-legible_gbia0524364a.mp3,10.86
+78_tahayart-warrahman-i_cheikh-ahmed-cheikh-syrie_gbia0299674a,finetune,heavy,Opera Disc,"Cheikh Ahmed; Cheikh, Syrie",data/real78/78_tahayart-warrahman-i_cheikh-ahmed-cheikh-syrie_gbia0299674a.mp3,4.26
+78_none-legible_fareed-sabah_gbia0310712b,finetune,light,Al-chark,Fareed & Sabah,data/real78/78_none-legible_fareed-sabah_gbia0310712b.mp3,10.85
+78_ma-arad-ez-zhoor_sami-as-sidawi_gbia0475044a,finetune,light,Arabphon,Sami As-Sidawi,data/real78/78_ma-arad-ez-zhoor_sami-as-sidawi_gbia0475044a.mp3,9.77
+78_none-legible_elie-baida-karima-ahmad_gbia0393204b,finetune,medium,Alamphon,Elie Baida & Karima Ahmad,data/real78/78_none-legible_elie-baida-karima-ahmad_gbia0393204b.mp3,10.87
+78_es-maaney_nour-el-hoda_gbia0475034a,finetune,medium,Arabphon,Nour El Hoda,data/real78/78_es-maaney_nour-el-hoda_gbia0475034a.mp3,10.9
+78_1-prophets-birthday-song-noor-al-muffadah-lah-light-of-the-redeemed_sheikh-sal_gbia8000234ac,finetune,medium,Ethnic Folkways Library,Sheikh Salah-ud-Din Kubbarah and group,data/real78/78_1-prophets-birthday-song-noor-al-muffadah-lah-light-of-the-redeemed_sheikh-sal_gbia8000234ac.mp3,5.38

@@ -1,0 +1,33 @@
+id,artist,method,seconds,real_drift,noise_floor_change,high_band_change
+78_mohamad-shamkh_mal-albak-alaya_gbia0073185a,Mal Albak Alaya,Model 5,983.8145849704742,0.14111328125,-8.301895,-20.621323
+78_mohamad-shamkh_mal-albak-alaya_gbia0073185a,Mal Albak Alaya,Model 5 + BABE-2,983.8145849704742,0.6424560546875,-13.78582,-6.876181
+78_none-legible_prof-mohamed-abdel-wahab_gbia0393203a,Prof. Mohamed Abdel-Wahab,Model 5,1120.4646043777466,0.25982666015625,-3.624645233154297,-14.161261558532717
+78_none-legible_prof-mohamed-abdel-wahab_gbia0393203a,Prof. Mohamed Abdel-Wahab,Model 5 + BABE-2,1120.4646043777466,0.556396484375,-5.742877960205078,-14.084806442260742
+78_as-ahar-wa-abat_gbia0310714b,,Model 5,1074.9301681518555,0.158203125,-2.2363510131835938,-14.887933731079102
+78_as-ahar-wa-abat_gbia0310714b,,Model 5 + BABE-2,1074.9301681518555,0.404052734375,-3.504239082336426,-8.707947731018066
+78_none-legible_prof-moh-abdel-wahab_gbia0299894b,Prof. Moh.; Abdel; Wahab,Model 5,1022.3983254432678,0.054443359375,-3.84454345703125,-12.452564239501953
+78_none-legible_prof-moh-abdel-wahab_gbia0299894b,Prof. Moh.; Abdel; Wahab,Model 5 + BABE-2,1022.3983254432678,0.45751953125,-5.068943977355957,-12.26778793334961
+78_none-legible_prof-moh-abdel-wahab_gbia0299894a,Prof. Moh.; Abdel; Wahab,Model 5,1058.8144912719727,0.02685546875,-9.707178115844727,-26.12782096862793
+78_none-legible_prof-moh-abdel-wahab_gbia0299894a,Prof. Moh.; Abdel; Wahab,Model 5 + BABE-2,1058.8144912719727,0.2838134765625,-18.536508560180664,-16.152984619140625
+78_dar-el-bachayer-ii_mohamed-eff-abdel-wahhab_gbia0322518b,Mohamed Eff. Abdel Wahhab,Model 5,1103.7734699249268,0.0615234375,-13.273246765136719,-30.922334671020508
+78_dar-el-bachayer-ii_mohamed-eff-abdel-wahhab_gbia0322518b,Mohamed Eff. Abdel Wahhab,Model 5 + BABE-2,1103.7734699249268,0.38916015625,-17.430559158325195,-11.767444610595703
+78_dar-el-bachayer_mohamed-eff-abdel-wahhab_gbia0322518a,Mohamed Eff. Abdel Wahhab,Model 5,1016.7961320877075,0.07568359375,-15.958022117614746,-59.47148895263672
+78_dar-el-bachayer_mohamed-eff-abdel-wahhab_gbia0322518a,Mohamed Eff. Abdel Wahhab,Model 5 + BABE-2,1016.7961320877075,0.381591796875,-8.750802993774414,-8.567604064941406
+78_sahil-guefoun-i_cheikh-youssef-el-menialawi-caire_gbia0299355a,Cheikh Youssef El Menialawi; CAIRE,Model 5,986.160218000412,0.27783203125,-12.612293243408203,-57.824737548828125
+78_sahil-guefoun-i_cheikh-youssef-el-menialawi-caire_gbia0299355a,Cheikh Youssef El Menialawi; CAIRE,Model 5 + BABE-2,986.160218000412,0.68212890625,-15.167445182800293,-34.650760650634766
+78_sahil-guefoun-ii_cheikh-youssef-el-menialawi-caire_gbia0299355b,Cheikh Youssef El Menialawi; CAIRE,Model 5,1034.681346654892,0.246337890625,-9.111629486083984,-54.574459075927734
+78_sahil-guefoun-ii_cheikh-youssef-el-menialawi-caire_gbia0299355b,Cheikh Youssef El Menialawi; CAIRE,Model 5 + BABE-2,1034.681346654892,1.03564453125,-5.728852272033691,-27.995155334472656
+78_min-abi-ma-ahwa-i_cheikh-sayed-safty-caire_gbia0299738a,"Cheikh Sayed Safty, Caire",Model 5,1110.3311421871185,0.05078125,-3.203756332397461,-25.99305534362793
+78_min-abi-ma-ahwa-i_cheikh-sayed-safty-caire_gbia0299738a,"Cheikh Sayed Safty, Caire",Model 5 + BABE-2,1110.3311421871185,0.5179443359375,-4.253900527954102,-16.166786193847656
+78_bifticarak-eh-yefidak-ii_feu-cheikh-youssef-el-menialawi_gbia0297717b,Feu Cheikh Youssef El Menialawi,Model 5,1026.6349620819092,0.17724609375,-13.288095474243164,-56.71742630004883
+78_bifticarak-eh-yefidak-ii_feu-cheikh-youssef-el-menialawi_gbia0297717b,Feu Cheikh Youssef El Menialawi,Model 5 + BABE-2,1026.6349620819092,0.51318359375,-14.532033920288086,-22.897174835205078
+78_bifticarak-eh-yefidak-i_feu-cheikh-youssef-el-menialawi_gbia0297717a,Feu Cheikh Youssef El Menialawi,Model 5,1068.5704672336578,0.24462890625,-12.769231796264648,-43.31993865966797
+78_bifticarak-eh-yefidak-i_feu-cheikh-youssef-el-menialawi_gbia0297717a,Feu Cheikh Youssef El Menialawi,Model 5 + BABE-2,1068.5704672336578,0.574462890625,-13.80643367767334,-34.76316833496094
+78_none-legible_layali-nahawand-ii-cheikh-abou-el-ela-mohamed-caire_gbia0299707b,"Layali Nahawand II; Cheikh Abou el Ela Mohamed, Caire",Model 5,1057.1829707622528,0.22607421875,-7.685053825378418,-32.41608428955078
+78_none-legible_layali-nahawand-ii-cheikh-abou-el-ela-mohamed-caire_gbia0299707b,"Layali Nahawand II; Cheikh Abou el Ela Mohamed, Caire",Model 5 + BABE-2,1057.1829707622528,1.29296875,-7.768916130065918,-16.94346046447754
+78_ilzam-bab-rabbak-ii_mahmoud-el-boulaki-caire_gbia0299665b,Mahmoud el Boulaki; Caire,Model 5,892.6614561080933,0.054443359375,-4.352294921875,-58.1827392578125
+78_ilzam-bab-rabbak-ii_mahmoud-el-boulaki-caire_gbia0299665b,Mahmoud el Boulaki; Caire,Model 5 + BABE-2,892.6614561080933,0.5849609375,-4.750060081481934,-13.521429061889648
+78_ilzam-bab-rabbak-i_mahmoud-el-boulaki-caire_gbia0299665a,Mahmoud el Boulaki; Caire,Model 5,1025.4255270957947,0.057861328125,-3.8681411743164062,-58.66458511352539
+78_ilzam-bab-rabbak-i_mahmoud-el-boulaki-caire_gbia0299665a,Mahmoud el Boulaki; Caire,Model 5 + BABE-2,1025.4255270957947,0.6158447265625,-2.7623653411865234,-18.748029708862305
+78_ya-maria-ii_zaki-eff-mourad-caire_gbia0302662b,"Zaki Eff, Mourad, Caire",Model 5,1022.2008309364319,0.083984375,-2.713685989379883,-34.326568603515625
+78_ya-maria-ii_zaki-eff-mourad-caire_gbia0302662b,"Zaki Eff, Mourad, Caire",Model 5 + BABE-2,1022.2008309364319,0.664306640625,-2.736330032348633,-14.020659446716309

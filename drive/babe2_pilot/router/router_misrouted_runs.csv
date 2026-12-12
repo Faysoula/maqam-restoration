@@ -1,0 +1,3 @@
+tag,tier,hiss_db,floor_db,clicks_per_s,log_clicks,path,babe_seconds,babe_drift_cents,total_seconds,team_label,m5_noise_below_music,m5_high_band_rel,routed_noise_below_music,routed_high_band_rel
+78_min-aouilha_jamili-matouk_gbia0393230b,heavy,-23.92,-15.43,17.77,2.93,Model 5 + BABE-2,1159.0,0.47,1161.9,medium,-3.59,-14.63,-3.63,-21.5
+78_none-legible_jamili-matouk_gbia0393215b,heavy,-27.23,-14.59,28.33,3.38,Model 5 + BABE-2,987.0,0.55,989.4,medium,-2.32,-9.76,-8.39,-16.59

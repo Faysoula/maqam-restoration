@@ -1,0 +1,25 @@
+id,maqam,instrument,method,seconds,drift,pull,pitch_frames
+maqam_bayyat_nay_0,maqam_bayyat,nay,Model 5,594.2650415897369,0.058837890625,0.1752714216709137,764
+maqam_bayyat_nay_0,maqam_bayyat,nay,Model 5 + BABE-2,594.2650415897369,0.20947265625,0.1738209426403045,764
+maqam_bayyat_oud_0,maqam_bayyat,oud,Model 5,646.0065791606903,0.01080322265625,-0.0028054756112396,758
+maqam_bayyat_oud_0,maqam_bayyat,oud,Model 5 + BABE-2,646.0065791606903,0.546142578125,0.2321953326463699,748
+maqam_hijaz_nay_0,maqam_hijaz,nay,Model 5,659.356716632843,0.0435791015625,1.345044493675232,751
+maqam_hijaz_nay_0,maqam_hijaz,nay,Model 5 + BABE-2,659.356716632843,0.13720703125,-4.474212646484375,751
+maqam_hijaz_oud_0,maqam_hijaz,oud,Model 5,589.4904372692108,0.0771484375,,752
+maqam_hijaz_oud_0,maqam_hijaz,oud,Model 5 + BABE-2,589.4904372692108,1.07403564453125,,690
+maqam_nahawand_nay_0,maqam_nahawand,nay,Model 5,559.4781320095062,0.0325927734375,,752
+maqam_nahawand_nay_0,maqam_nahawand,nay,Model 5 + BABE-2,559.4781320095062,0.2188720703125,,752
+maqam_nahawand_oud_0,maqam_nahawand,oud,Model 5,584.3860049247742,0.034912109375,,754
+maqam_nahawand_oud_0,maqam_nahawand,oud,Model 5 + BABE-2,584.3860049247742,0.238037109375,,753
+maqam_rast_nay_0,maqam_rast,nay,Model 5,521.727103471756,0.033203125,-0.0067933546379208565,771
+maqam_rast_nay_0,maqam_rast,nay,Model 5 + BABE-2,521.727103471756,0.214599609375,-0.5204794406890869,771
+maqam_rast_oud_0,maqam_rast,oud,Model 5,529.2499876022339,0.015869140625,-0.0007158699445426464,760
+maqam_rast_oud_0,maqam_rast,oud,Model 5 + BABE-2,529.2499876022339,0.1865234375,-0.8582274317741394,708
+maqam_saba_nay_0,maqam_saba,nay,Model 5,588.3951616287231,0.010009765625,,766
+maqam_saba_nay_0,maqam_saba,nay,Model 5 + BABE-2,588.3951616287231,0.124755859375,,766
+maqam_saba_oud_0,maqam_saba,oud,Model 5,638.0480580329895,0.0771484375,0.6885786056518555,766
+maqam_saba_oud_0,maqam_saba,oud,Model 5 + BABE-2,638.0480580329895,0.261962890625,-0.27519434690475464,711
+maqam_segah_nay_0,maqam_segah,nay,Model 5,666.013345003128,0.014404296875,0.12162590026855469,735
+maqam_segah_nay_0,maqam_segah,nay,Model 5 + BABE-2,666.013345003128,0.2841796875,-1.4577598571777344,735
+maqam_segah_oud_0,maqam_segah,oud,Model 5,573.2147979736328,0.023193359375,,763
+maqam_segah_oud_0,maqam_segah,oud,Model 5 + BABE-2,573.2147979736328,0.131591796875,,752

@@ -1,0 +1,4 @@
+method,melodies: pull to Western notes (cents),melodies: pitch drift (cents),real 78s: drift vs original (cents),real 78s: noise floor (dB),real 78s: 5–11 kHz energy (dB)
+Model 5,0.33 ± 0.38,0.04 ± 0.01,0.14 ± 0.04,-7.91 ± 2.26,-37.54 ± 8.74
+Model 5 + BABE-2,-1.03 ± 1.21,0.30 ± 0.15,0.60 ± 0.12,-9.02 ± 2.73,-17.38 ± 4.21
+Westernizer (control),36.6,,,,

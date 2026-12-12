@@ -1,0 +1,11 @@
+,version_1,version_2,votes,wins_1,wins_2,same,share_1_of_decisive,p,p_holm,clear winner?
+0,original 78,Aalto (pretrained),65,7,53,5,0.11666666666666667,7.671918274276823e-10,7.671918274276823e-09,Aalto (pretrained)
+1,original 78,Aalto fine-tuned (Arabic),36,2,33,1,0.05714285714285714,3.6729034036397934e-08,3.305613063275814e-07,Aalto fine-tuned (Arabic)
+3,original 78,U-Net v2 + real 78s (ours),53,8,43,2,0.1568627450980392,6.867117736675254e-07,5.493694189340204e-06,U-Net v2 + real 78s (ours)
+2,original 78,U-Net v2 (ours),49,7,40,2,0.14893617021276595,1.0709118214435875e-06,7.496382750105113e-06,U-Net v2 (ours)
+9,U-Net v2 (ours),U-Net v2 + real 78s (ours),59,7,29,23,0.19444444444444445,0.00031255115754902363,0.0018753069452941418,U-Net v2 + real 78s (ours)
+5,Aalto (pretrained),U-Net v2 (ours),47,27,17,3,0.6136363636363636,0.17417114727072658,0.8708557363536329,no
+7,Aalto fine-tuned (Arabic),U-Net v2 (ours),53,29,19,5,0.6041666666666666,0.19341265286193737,0.8708557363536329,no
+6,Aalto (pretrained),U-Net v2 + real 78s (ours),44,20,14,10,0.5882352941176471,0.39152830513194203,1.0,no
+8,Aalto fine-tuned (Arabic),U-Net v2 + real 78s (ours),62,26,24,12,0.52,0.887724827340783,1.0,no
+4,Aalto (pretrained),Aalto fine-tuned (Arabic),50,16,16,18,0.5,1.0,1.0,no
