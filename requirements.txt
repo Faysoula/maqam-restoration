@@ -1,5 +1,5 @@
 # Tested on Google Colab (Python 3.13.18, T4 GPU). Also needs ffmpeg and git on the system.
-# hydra-core, einops and wandb are only needed by BABE-2 (5_babe2_pilot, 5c_router_tool).
+# hydra-core, einops and wandb are only needed by BABE-2 (4a_babe2_pilot, 4c_router_tool).
 numpy==2.4.6
 pandas==2.2.3
 scipy==1.16.3
@@ -9,7 +9,7 @@ librosa==0.11.0
 soundfile==0.14.0
 requests==2.34.2
 PyYAML==6.0.4
-torch==2.14.1+cpu
+torch==2.14.1
 tensorflow==2.21.0
 tf_keras==2.21.0
 torchcrepe==0.0.24
