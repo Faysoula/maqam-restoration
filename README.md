@@ -1,5 +1,14 @@
 # Maqam-Preserving Restoration of Historical Arab Music Recordings
 
+<p align="center">
+  <a href="https://faysoula.github.io/listening-library/"><img src="https://img.shields.io/badge/%E2%96%B6%20Listen%20to%20the%20restorations-faysoula.github.io%2Flistening--library-1F2050?style=for-the-badge" alt="Listen to the restorations"></a>
+</p>
+
+<p align="center"><b>Start here: <a href="https://faysoula.github.io/listening-library/">hear the results</a>.</b><br>
+All 53 real Arabic 78s from our test set, in every version (the original, Aalto and our Models 1–5) at the same loudness, with spectrograms and a step-by-step look at how the model cleans a record.</p>
+
+---
+
 CMPS 364 Advanced Machine Learning, American University of Beirut, Fall 2026
 Faysal Elestwani · Leen Samidi · Wassim Al Harake
 
@@ -9,8 +18,9 @@ Western scale, so a restorer could remove the noise **and** bend those notes. We
 music, fine-tune them on real damaged Arabic 78s, and measure both noise removal and maqam fidelity. We compare them
 with the state-of-the-art pretrained restorer from Aalto University (Moliner & Välimäki, 2022).
 
-**Listen:** the [listening gallery](https://faysoula.github.io/listening-library/) has all 53 real test records in every version.
-The blind listening test ran on [this site](https://faysoula.github.io/listening-test/) ([code](https://github.com/Faysoula/listening-test)); the gallery's code is in [Faysoula/listening-library](https://github.com/Faysoula/listening-library).
+**Links:** [listening gallery](https://faysoula.github.io/listening-library/) ([code](https://github.com/Faysoula/listening-library)) ·
+[blind listening test](https://faysoula.github.io/listening-test/) ([code](https://github.com/Faysoula/listening-test)) ·
+[trained weights](https://drive.google.com/drive/folders/1XAwMLHnlZRjfeNKx6jfrTnDfvBrpFa7-?usp=sharing)
 
 ## Main results
 
